@@ -1,0 +1,13 @@
+model,tag,model_type,layers,kv_heads,q_heads,head_dim,attention,hub_revision,default_attn_impl,transformers,check_input,n_pos,hook_layers,hook_max_abs_logit_diff,hook_max_abs_hidden_diff,hook_argmax_agree,max_abs_logit,tf32
+Qwen/Qwen2.5-7B-Instruct,Qwen2.5-7B-Instruct,qwen2,28,4,28,128,GQA,a09a35458c702b33eeacc393d103063234e8bc28,sdpa,4.57.6,needle L8192,8184,28,0.0,0.0,8184,35.82969665527344,False
+Qwen/Qwen3.5-9B,Qwen3.5-9B,qwen3_5 (text: qwen3_5_text),"32 (8 full_attention: 3,7,11,15,19,23,27,31)",4,16,256,GQA (hybrid: 24 Gated DeltaNet layers without token KV cache),c202236235762e1c871ad0ccb60c8ee5ba337b9a,sdpa,5.24.0,needle L8192,8184,8,0.0,0.0,8184,36.48063659667969,False
+Qwen/Qwen2.5-0.5B-Instruct,Qwen2.5-0.5B-Instruct,qwen2,24,2,14,64,GQA,7ae557604adf67be50417f59c2c2f167def9a775,sdpa,4.57.6,needle L8192,8184,24,0.0,0.0,8184,35.46791076660156,False
+Qwen/Qwen2.5-1.5B-Instruct,Qwen2.5-1.5B-Instruct,qwen2,28,2,12,128,GQA,989aa7980e4cf806f80c7fef2b1adb7bc71aa306,sdpa,4.57.6,needle L8192,8184,28,0.0,0.0,8184,41.26283264160156,False
+Qwen/Qwen2.5-3B-Instruct,Qwen2.5-3B-Instruct,qwen2,36,2,16,128,GQA,aa8e72537993ba99e69dfaafa59ed015b17504d1,sdpa,4.57.6,needle L8192,8184,36,0.0,0.0,8184,44.005367279052734,False
+Qwen/Qwen2.5-14B-Instruct,Qwen2.5-14B-Instruct,qwen2,48,8,40,128,GQA,cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8,sdpa,4.57.6,needle L8192,8184,48,0.0,0.0,8184,43.5329475402832,False
+Qwen/Qwen1.5-7B-Chat,Qwen1.5-7B-Chat,qwen2,32,32,32,128,MHA,5f4f5e69ac7f1d508f8369e977de208b4803444b,sdpa,4.57.6,needle L8192,8184,32,0.0,0.0,8184,32.8741569519043,False
+mistralai/Mistral-7B-Instruct-v0.3,Mistral-7B-Instruct-v0.3,mistral,32,8,32,128,GQA,c170c708c41dac9275d15a8fff4eca08d52bab71,sdpa,4.57.6,needle L8192,8184,32,0.0,0.0,8184,32.36420440673828,False
+HuggingFaceTB/SmolLM2-1.7B-Instruct,SmolLM2-1.7B-Instruct,llama,24,32,32,64,MHA,31b70e2e869a7173562077fd711b654946d38674,sdpa,4.57.6,needle L8192,8184,24,0.0,0.0,8184,45.52764892578125,False
+Qwen/Qwen3-8B,Qwen3-8B,qwen3,36,8,32,128,GQA,b968826d9c46dd6066d109eabc6255188de91218,sdpa,4.57.6,needle L8192,8184,36,0.0,0.0,8184,58.017860412597656,False
+ibm-granite/granite-4.2-8b,granite-4.2-8b,granite,40,8,32,128,GQA,a7042144125ce5ae64f89610e8289647fc000b9a,sdpa,4.57.6,needle L8192,8184,40,0.0,0.0,8184,33.89496994018555,False
+Qwen/Qwen2.5-7B-Instruct-1M,Qwen2.5-7B-Instruct-1M,qwen2,28,4,28,128,GQA,e28526f7bb80e2a9c8af03b831a9af3812f18fba,sdpa,4.57.6,needle L8192,8184,28,0.0,0.0,8184,34.92543411254883,False

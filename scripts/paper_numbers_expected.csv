@@ -1,0 +1,315 @@
+key,section,description,paper,tex_line
+ceiling_models_k64,Abstract,"mean ceiling at k=64, 8K, range over models",0.18--0.36,98
+index_reach_models,Abstract,graph indexes after the reduction to Euclidean search reach the ceiling,nearly every model,98
+reads_codes_vs_index,Abstract,"reads of ranking with resident codes / reads of an index over the keys, to reach the ceiling",at most a quarter,98
+rules_conc_min_ratio,Abstract,published rules vs the oracle where attention is concentrated,at least 1.7,98
+models_size_range,Abstract,model sizes,0.5B to 14B,98
+models_length_study,Abstract,models on which the context length is varied,one,98
+grid_length_max,Abstract,longest context,64K,98
+vibe_datasets,1,attention datasets of VIBE,two,119
+models_count,1,number of models,eleven,121
+models_series,1,model series,"Qwen, Mistral, SmolLM2, and Granite",121
+models_size_range,1,model sizes,0.5B to 14B,121
+grid_lengths_all,1,context lengths,4K to 64K,121
+zoo_configurations,1,primitive configurations,fifteen,121
+zoo_families,1,primitive families,nine,121
+ceiling_models_k64,1,"mean ceiling at k=64, 8K, range over models",0.18--0.36,126
+hnsw_ip_reach_models,1,graph indexes on inner products stay above the ceiling,all models but one,128
+hnsw_aug_needs_queries,1,models where only the graph built from context queries reaches the ceiling,one model,128
+vibe_hnsw_ip_recall,1,"VIBE, HNSW on inner products, recall@100",below a quarter,128
+vibe_hnsw_eucl_recall,1,"VIBE, HNSW after the reduction, recall@100",about 90%,128
+vibe_max_keys,1,"VIBE, keys per head of the largest dataset",257K,128
+reads_codes_vs_index,1,reads of ranking with resident codes / reads of an index over the keys,at most a quarter,128
+rules_conc_min_ratio,1,"every rule vs the oracle where attention is concentrated, every model",at least 1.7,130
+models_count,1,number of models,eleven,131
+grid_lengths_all,1,context lengths,4K to 64K,131
+zoo_families,1,primitive families,nine,138
+running_conc_mass,2.2,"concentrated head, mass of the top 64 and the forced set",0.998,196
+running_conc_ceiling,2.2,"concentrated head, ceiling",0.003,196
+running_diff_outside,2.2,"diffuse head, mass outside the top 64 and the forced set",a fifth,196
+running_diff_mass,2.2,"diffuse head, mass of the top 64 and the forced set",0.786,196
+running_diff_ceiling,2.2,"diffuse head, ceiling",0.31,196
+running_ratio,2.2,diffuse / concentrated ceiling,about a hundred,196
+subceiling_primitives,2.3,primitive cells below the ceiling,11%,210
+subceiling_rules,2.3,rule cells below the ceiling,6%,210
+capture_median_dev,3.1,"attention-weight deviation, median over traces",1e-6,234
+capture_max_dev_all,3.1,"attention-weight deviation, largest",at most 3e-4,234
+oracle_identity,3.1,selective attention with k=m vs full attention,below 1e-9,234
+models_count,3.2,number of models,eleven,239
+qwen25_sizes,3.2,Qwen2.5 sizes,"0.5B, 1.5B, 3B, 7B, and 14B",239
+mha_models,3.2,models with MHA,Qwen1.5-7B and SmolLM2-1.7B,239
+arch_qwen35_layers,3.2,"Qwen3.5-9B, layers with softmax attention",8 of the 32,239
+grid_workloads_8k,3.2,workloads,Eight,241
+grid_workloads_8k,3.2,workloads per model at 8K,eight,243
+models_length_study,3.2,models on which the context length is varied,one,243
+grid_lengths_q7,3.2,other lengths of Qwen2.5-7B,"4K, 16K, and 32K",243
+grid_lengths_long,3.2,length of the long-context variant,64K,243
+grid_length_q7_max,3.2,longest length of Qwen2.5-7B,32K,243
+grid_lengths_multiturn,3.2,lengths of the multi-turn traces,8K and 32K,243
+table_bytes_pq,3.3 / Table 2,PQ bytes,24,257
+table_comps_codecs,3.3 / Table 2,PQ reads at k=128,128,257
+table_bytes_opq,3.3 / Table 2,OPQ bytes,32,258
+table_comps_codecs,3.3 / Table 2,OPQ reads at k=128,128,258
+table_bytes_rvq,3.3 / Table 2,RVQ 8x4 / 4x8 bytes,12 / 69,259
+table_comps_codecs,3.3 / Table 2,RVQ reads at k=128,128,259
+table_bytes_sq,3.3 / Table 2,int8 / int4 bytes,128 / 64,260
+table_comps_codecs,3.3 / Table 2,int8 / int4 reads at k=128,128,260
+table_bytes_rabitq,3.3 / Table 2,RaBitQ bytes,32,261
+table_comps_codecs,3.3 / Table 2,RaBitQ reads at k=128,128,261
+table_bytes_pca,3.3 / Table 2,PCA r16 / r32 bytes,65 / 130,262
+table_comps_codecs,3.3 / Table 2,PCA reads at k=128,128,262
+table_bytes_lsh,3.3 / Table 2,"LSH 128 / 256 bits, resident bytes",24 / 48,264
+table_comps_lsh,3.3 / Table 2,LSH reads at k=128,128,264
+table_bytes_ivf,3.3 / Table 2,"IVF, 64 lists, resident bytes",8,265
+table_comps_ivf,3.3 / Table 2,"IVF, 8 of 64 lists probed, reads at k=128",987,265
+table_bytes_hnsw,3.3 / Table 2,"HNSW, degree 32, resident bytes",256,266
+table_comps_hnsw,3.3 / Table 2,"HNSW, degree 32, reads at k=128","1,153",266
+table_bytes_composite,3.3 / Table 2,IVFPQ / HNSWSQ bytes,28 / 384,267
+table_comps_composite,3.3 / Table 2,IVFPQ / HNSWSQ reads at k=128,128,267
+table_bytes_hnsw_aug,3.3 / Table 2,"HNSW after the reduction, resident bytes",256,268
+table_comps_hnsw_aug,3.3 / Table 2,"HNSW after the reduction, reads at k=128","1,619",268
+table_bytes_qag,3.3 / Table 2,"RoarGraph inner product / Euclidean, resident bytes",96 / 119,269
+table_comps_qag,3.3 / Table 2,"RoarGraph inner product / Euclidean, reads at k=128","1,512 / 1,801",269
+table_bytes_ivf_sqrt,3.3 / Table 2,"IVF with 4 sqrt(m) lists, resident bytes",27,270
+table_comps_ivf_sqrt,3.3 / Table 2,"IVF with 4 sqrt(m) lists, 64 probed, reads at k=128","1,351",270
+table_bytes_ivfpq_rr,3.3 / Table 2,"IVFPQ with rerank, resident bytes",32,271
+table_comps_ivfpq_rr,3.3 / Table 2,"IVFPQ, 32 of 64 lists, rerank of 2k, reads at k=128",256,271
+table_bytes_hnswsq_aug,3.3 / Table 2,"HNSW on int8 codes after the reduction, resident bytes",385,272
+table_comps_hnswsq_aug,3.3 / Table 2,"HNSW on int8 codes, rerank of 2k, reads at k=128",256,272
+zoo_configurations,3.3,primitive configurations,fifteen,283
+zoo_families,3.3,primitive families,nine,283
+rules_count,3.3,published rules,five,283
+zoo_composites,3.3,configurations that combine pruning with compression,Two,283
+vibe_datasets,3.3,attention datasets of VIBE,two,285
+vibe_keys,3.3,keys per head of the VIBE datasets,188K and 257K,285
+rules_count,3.3,published rules,five,287
+adakv_budget_floor,3.3,Ada-KV: every head keeps at least floor(0.2k) tokens,every head,287
+arch_mha_heads,3.4,query heads of the multi-head models,32,294
+grid_budgets_by_length,3.4,budgets per context length,"16 to 256 at 4K and 8K tokens, 16 to 1024 at 16K and 32K tokens, and 64 to 2048 at 64K tokens",294
+grid_traces,3.4,traces in the grid,100,294
+grid_cells,3.4,cells in the grid,"about 315,000",294
+len_workloads_count,4 / Fig. 2,workloads of the length study,Three,311
+grid_workloads_8k,4 / F1a,workloads of 7B/8K,eight,320
+ceiling_q7_k64,4 / F1a,"ceiling at k=64, 7B/8K, range over workloads",0.21--0.28,320
+ceiling_q7_vs_pq_gap,4 / F1a,"ceiling / PQ gap, 7B/8K, k=64",about five times,320
+table_bytes_pq,4 / F1a,PQ bytes,24,320
+budget_frac_k256,4 / F1a,k=256 as a fraction of 8K,3%,320
+ceiling_outside_f,4 / F1a,oracle outside F lowers the mean ceiling by,3%,320
+ceiling_per_group,4 / F1a,one set per KV group raises the mean ceiling by,a fifth,320
+ceiling_first_layer_highest,4 / F1a,the first layer has the highest ceiling,highest,320
+ceiling_without_first_layer,4 / F1a,mean ceiling with and without the first layer,0.24 to 0.21,320
+ceiling_cell_median,4 / F1a,median ceiling over cells,0.15,320
+ceiling_q7_split,4 / F1b,"diffuse / concentrated half, 7B/8K, range over workloads",four to eight times,322
+ceiling_q7_heads_02,4 / F1b,heads with a ceiling above 0.2,more than half,322
+len_workloads_count,4 / F1c,workloads of the length study,three,342
+grid_lengths_q7_range,4 / F1c,lengths of the length study,4K to 32K,342
+ceiling_growth_k64,4 / F1c,"ceiling growth at k=64, 4K to 32K",about half to two thirds,342
+budget_frac_len,4 / F1c,fixed budget fraction k/m,1.6%,342
+ceiling_frac_decreases,4 / F1c,ceiling decreases at k/m=1.6% on the three workloads,all three,342
+len_fold,4 / F1c,longest / shortest context of the length study,eightfold,342
+budget_factor,4 / F1c,"budget factor for a constant ceiling, 4K to 32K",2.7 to 5.7,342
+predict_auc_min_model,4 / F1d,"mean AUC per model, smallest",at least 0.77,344
+cross_workload_auc_min,4 / F1d,"cross-workload AUC, mean per model, smallest",at least 0.75,344
+value_greedy_p90,4 / F1e,"greedy selector, one cell in ten",more than half,346
+high_ceiling_mass_third,4 / F1e,mass of the top-k set in the cells with ceiling above 0.9,less than a third,346
+high_ceiling_oracle,4 / F1e,mean error of the oracle in those cells,1.4,346
+high_ceiling_greedy,4 / F1e,mean error of the greedy selector in those cells,0.6,346
+metric_recall09_spread,5 / F2a,error of cells with the same recall@k (0.88-0.92),almost zero to above two,353
+metric_q7_rho_mass,5 / F2a,"|rho| with mass recall per workload, 7B/8K, k=64",0.74--0.82,353
+metric_q7_rho_recall,5 / F2a,"|rho| with recall@k per workload, 7B/8K, k=64",0.26--0.29,353
+running_diff_outside,5 / F2a,mass outside the top 64 on the diffuse head,a fifth,353
+metric_within_mass,5 / F2b,"within a cell, mean |rho| with mass recall per budget",0.87 to 0.93,355
+metric_within_recall,5 / F2b,"within a cell, mean |rho| with recall@k per budget",0.78 to 0.90,355
+metric_within_win,5 / F2b,cells where mass recall ranks the methods better,about four of five,355
+zoo_configurations,6,primitive configurations,fifteen,375
+zoo_frontier,6 / F3a,"codecs on the error-bytes frontier, k=64","RVQ, PQ, OPQ, int4, int8",377
+zoo_frontier_first_bytes,6 / F3a,"bytes of RVQ, the smallest frontier codec",12,377
+zoo_frontier_last_bytes,6 / F3a,"bytes of int8, the largest frontier codec",128,377
+zoo_frontier_count,6 / F3a,codecs on the frontier,five,377
+zoo_frontier_every_budget,6 / F3a,same frontier at every budget,every budget,377
+zoo_int8_vs_ceiling_q7,6 / F3a,"|int8 - ceiling|, 7B/8K, k=64",within 0.001,377
+zoo_int4_vs_ceiling_q7,6 / F3a,"|int4 - ceiling|, 7B/8K, k=64",within 0.01,377
+int4_half_bytes,6 / F3a,int4 bytes / int8 bytes,half,377
+bf16_bytes,6 / F3a,bytes of a bf16 key,256,377
+rabitq4_vs_int4,6 / F3a,RaBitQ with 4 bits per dimension vs int4,higher,377
+int8_within_ceiling_models,6 / Table 3,"int8 vs ceiling on every model, 8K, k=64",within 0.001,380
+pq_ceiling_models,6 / F3a,"PQ / ceiling over models, 8K, k=64",1.12 to 1.67,393
+codecs_within_ceiling_models,6 / F3a,"int4 and int8 vs ceiling on every model, 8K, k=64",within 0.01,393
+reads_pool4k,6 / F3b,reads of a pool of 4k,256,395
+table_bytes_opq,6 / F3b,OPQ bytes,32,395
+opq_pool4k_reaches,6 / F3b,OPQ with a pool of 4k,reaches the ceiling,395
+table_bytes_pq,6 / F3b,PQ bytes,24,395
+pq_pool4k_gap,6 / F3b,"PQ with a pool of 4k, gap",within 0.007,395
+index_reads_factor,6 / F3b,"reads of indexes over the keys / codes, to reach the ceiling",at least four times,395
+hnsw_ip_last_gap,6 / F3b,"HNSW on inner products, gap at its largest search setting",0.03,395
+hnsw_ip_last_reads,6 / F3b,"HNSW on inner products, reads at its largest search setting","about 2,900",395
+hnsw_aug_first_gap,6 / F3b,"HNSW after the reduction, gap at its smallest search setting",within 0.004,395
+hnsw_aug_first_reads,6 / F3b,"HNSW after the reduction, reads at its smallest search setting","about 1,000",395
+qag_aug_reach_reads,6 / F3b,"RoarGraph after the reduction, reads to reach the ceiling","about 1,200",395
+ivf_half_lists,6 / F3b,IVF lists probed to come within 0.004,half,395
+hnswsq_aug_reach_reads,6 / F3b,"HNSW on int8 codes, reads to reach the ceiling",256,395
+hnswsq_aug_scored,6 / F3b,"HNSW on int8 codes, codes scored",a third,395
+hnsw_links_bytes,6 / F3b,HNSW links per key,256,395
+ivfpq_hnswsq_gap,6 / F3b,"IVFPQ and HNSWSQ above the ceiling, k=64",0.04 to 0.06,395
+lsh_pool8k_gap,6 / F3b,LSH with a pool of 8k above the ceiling,0.05,395
+vibe_datasets,6 / F3b,attention datasets of VIBE,two,397
+vibe_keys,6 / F3b,keys per head of the VIBE datasets,188K and 257K,397
+vibe_hnsw_ip_recall,6 / F3b,"VIBE, HNSW on inner products, recall@100",fewer than a quarter,397
+vibe_hnsw_eucl_recall,6 / F3b,"VIBE, HNSW after the reduction, recall@100 scoring 5% of the keys",about 90%,397
+vibe_roar_eucl_recall,6 / F3b,"VIBE, RoarGraph after the reduction, recall@100 scoring 2.5% of the keys",96%,397
+wall_m_max,6 / F3c,keys of the largest timed head,32K,399
+wall_hnsw_aug_recall,6 / F3c,"HNSW after the reduction, recall@k at 32K keys",at least 95%,399
+wall_hnsw_aug_time,6 / F3c,"HNSW after the reduction / exact scan, time at 32K keys",a quarter to a third,399
+wall_m_max,6 / F3c,keys of the largest timed head,32K,416
+wall_build_range,6 / F3c,"OPQ, RVQ, HNSW build time per head at 32K keys",3 to 31 s,416
+wall_build_ms,6 / F3c,"int8/int4, IVF, LSH build time at 32K keys",milliseconds,416
+arch_q7_kv_heads,6 / F3c,KV heads of Qwen2.5-7B,112,416
+drift_ivf_largest,6 / F3d,IVF staleness penalty,largest,418
+drift_ivf_late,6 / F3d,IVF error on the last turns,0.30,418
+drift_ivf_lsh,6 / F3d,IVF error on the last turns vs LSH,about that of LSH,418
+drift_data_independent,6 / F3d,RaBitQ and LSH staleness penalty,zero,418
+drift_sq,6 / F3d,scalar quantization staleness penalty,negligible,418
+table_bytes_pq,7,PQ bytes,24,423
+value_table_sq4_dim_ref,7 / Table 4,"4 bits per dimension, 7B/8K",0.320,433
+value_table_sq4_dim_range,7 / Table 4,"4 bits per dimension, over models",0.027--0.867,433
+value_table_sq4_dim_below,7 / Table 4,"4 bits per dimension, below PQ",1 of 11,433
+value_table_sq4_dim_sx_ref,7 / Table 4,"exact sink tokens, 7B/8K",0.042,434
+value_table_sq4_dim_sx_range,7 / Table 4,"exact sink tokens, over models",0.025--0.499,434
+value_table_sq4_dim_sx_below,7 / Table 4,"exact sink tokens, below PQ",5 of 11,434
+value_table_sq4_dim_fx_ref,7 / Table 4,"exact forced tokens, 7B/8K",0.015,435
+value_table_sq4_dim_fx_range,7 / Table 4,"exact forced tokens, over models",0.006--0.460,435
+value_table_sq4_dim_fx_below,7 / Table 4,"exact forced tokens, below PQ",7 of 11,435
+value_table_tok4_ref,7 / Table 4,"4 bits per token, 7B/8K",0.144,436
+value_table_tok4_range,7 / Table 4,"4 bits per token, over models",0.039--0.153,436
+value_table_tok4_below,7 / Table 4,"4 bits per token, below PQ",2 of 11,436
+value_table_tok4_fx_ref,7 / Table 4,"per token with exact forced tokens, 7B/8K",0.017,437
+value_table_tok4_fx_range,7 / Table 4,"per token with exact forced tokens, over models",0.010--0.054,437
+value_table_tok4_fx_below,7 / Table 4,"per token with exact forced tokens, below PQ",11 of 11,437
+value_table_sq8_dim_ref,7 / Table 4,"8 bits per dimension, 7B/8K",0.006,438
+value_table_sq8_dim_range,7 / Table 4,"8 bits per dimension, over models",0.000--0.023,438
+value_table_sq8_dim_below,7 / Table 4,"8 bits per dimension, below PQ",11 of 11,438
+value_naive_over_pq_count,7 / F4a,4 bits per dimension above the PQ gap,ten of the eleven,443
+ladder_forced_mass,7 / F4a,attention mass of the forced tokens,one fifth to three fifths,443
+value_forced_exact_below,7 / F4a,models where exact forced tokens bring 4 bits below the PQ gap,seven,443
+value_forced_not_sufficient,7 / F4a,remaining models,four,443
+value_careful_below,7 / F4a,both measures below the PQ gap,every model,443
+ladder_iota_share,7 / F4b,interaction share of the joint error,2.4%,445
+ladder_iota_sign,7 / F4b,sign of the mean interaction,negative,445
+rules_q7_ratio_min,8 / F5a,"smallest rule ratio, 7B/8K",at least 1.4,466
+table_bytes_pq,8 / F5a,PQ bytes,24,466
+rules_pq_rule_cells,8 / F5a,PQ ratio on the rule cells,about 1.2,466
+grid_workloads_8k,8 / F5a,workloads of 7B/8K,eight,466
+rules_q7_best_count,8 / F5a,workloads where H2O and where SnapKV is the best rule,four,466
+rules_q7_h2o_snapkv_close,8 / F5a,workloads where H2O and SnapKV ratios are close,all eight,466
+quest_page_share,8 / F5a,one 16-token page of a budget of 64,a quarter,466
+rules_q7_streaming_last,8 / F5a,StreamingLLM weakest,every workload,466
+rules_conc_min_ratio,8 / F5b,"every rule in the concentrated half, every model",at least 1.7,468
+rules_best_mistral_granite,8 / F5b,"best rule ratio, Mistral-7B and Granite-4.2-8B",about 1.1,470
+rules_highest_ceiling,8 / F5b,models with the highest mean ceilings,Mistral-7B and Granite-4.2-8B,470
+rules_best_others,8 / F5b,"best rule ratio, other models",1.5 to 2.8,470
+value_least_forced_model,8 / F5b,model whose forced tokens hold the least mass,Qwen3.5-9B,470
+rules_best_max_model,8 / F5b,model with the highest best-rule ratio,Qwen3.5-9B,470
+rules_best_abs_err,8 / F5b,"mean error of the best rule, range over models",0.29 and 0.44,472
+rules_estimation_share_qwen,8 / F5b,"estimation share of the best-rule error, Qwen and SmolLM2",one third to two thirds,472
+rules_ceiling_share_mistral_granite,8 / F5b,"ceiling share, Mistral-7B and Granite-4.2-8B",almost nine tenths,472
+adakv_vs_snapkv,8 / F5c,"Ada-KV mean error above SnapKV, per budget",2 to 4%,474
+adakv_lower_share,8 / F5c,"(model, workload) where Ada-KV is lower",fewer than one third,474
+e2e_configs,9,configurations of the decoding loop,four,479
+grid_lengths_long,9,length of the long-context variant,64K,479
+e2e_workloads_q7,9 / Fig. 8,workloads pooled on 7B/8K,five,492
+e2e_methods,9,methods in the decoding loop,twelve,496
+e2e_method_mix,9,methods by kind,"the oracle, four codecs, IVF and HNSW as configured in the full grid, and the five published rules",496
+e2e_grid_large,9,7B/8K and Mistral-7B grids,five workloads with 16 examples each,496
+e2e_grid_small,9,14B and 32K grids,three workloads with 8 examples each,496
+e2e_calib_rho_q7,9 / F6a,"calibration Spearman, 7B/8K",0.84,498
+e2e_calib_pairs_q7,9 / F6a,method-budget pairs on 7B/8K,48,498
+e2e_calib_rho_budget_min,9 / F6a,"calibration Spearman within each budget, 7B/8K",at least 0.73,498
+e2e_calib_rho_32k,9 / F6a,"calibration Spearman, 32K",0.73,498
+e2e_calib_rho_14b,9 / F6a,"calibration Spearman, 14B",0.77,498
+e2e_calib_rho_mistral,9 / F6a,"calibration Spearman, Mistral-7B",0.34,498
+e2e_mistral_prims_vs_rules,9 / F6a,"Mistral-7B, k=64: attention error of the primitives vs the four rules",higher,498
+e2e_index_count,9 / F6a,indexes in the decoding loop,two,498
+e2e_int8_oracle_maxdiff,9 / F6a,|int8 - oracle| EM at every budget,within 0.02,500
+e2e_in_oracle_ci_k64,9 / F6a,methods inside the oracle interval from k=64,every codec and index,500
+rule_cells_em_rabitq,9 / F6a,RaBitQ EM at k=64,0.68,500
+rule_cells_em_rules,9 / F6a,four rules EM at k=64,0.23--0.48,500
+e2e_best_rule_k64,9 / F6a,best rule at k=64,Quest,500
+e2e_examples_q7,9 / Table 5,examples per entry,16,503
+table_e2e_needle,9 / Table 5,"EM at k=64, needle",needle & 1.00 & 1.00 & 1.00 & 1.00 & 0.75 & 0.75 & 1.00 & 0.00,511
+table_e2e_multikey,9 / Table 5,"EM at k=64, multi-key",multi-key & 1.00 & 1.00 & 1.00 & 0.44 & 0.00 & 0.00 & 0.94 & 0.00,512
+table_e2e_kvretrieve,9 / Table 5,"EM at k=64, KV-retrieval",KV-retrieval & 0.69 & 0.69 & 0.69 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00,513
+table_e2e_hotpotqa_long,9 / Table 5,"EM at k=64, HotpotQA",HotpotQA & 0.50 & 0.50 & 0.50 & 0.50 & 0.38 & 0.38 & 0.38 & 0.31,514
+table_e2e_aggregation,9 / Table 5,"EM at k=64, aggregation",aggregation & 0.79 & 0.35 & 0.42 & 0.19 & 0.04 & 0.02 & 0.06 & 0.00,515
+e2e_aggregation_oracle_loss,9,aggregation: accuracy of full attention lost by the oracle,more than half,520
+e2e_aggregation_int8_in_ci,9,aggregation: int8 vs the oracle interval,within,520
+e2e_other_workloads,9,workloads other than aggregation,four,520
+e2e_oracle_matches_full_other,9,oracle vs full on the other four workloads,matches,520
+e2e_q7_rules_kvretrieve,9,KV-retrieval: every published rule,fails,520
+e2e_mistral_within_full,9,Mistral-7B: oracle and int8 vs full from k=64,match,522
+e2e_mistral_streaming_last,9,Mistral-7B: StreamingLLM,last,522
+e2e_14b_below_full,9,14B at k=64: oracle and int8 below full attention,0.07,522
+e2e_14b_rules_kvretrieve,9,14B: rules on KV-retrieval at k=64,fails,522
+e2e_32k_budget_fraction,9,k/m at 32K relative to 8K,a quarter,522
+e2e_32k_k64,9,32K at k=64: int8 vs the oracle,matches,522
+e2e_32k_pq_k64,9,32K at k=64: PQ / oracle,about half,522
+len_workloads_count,9 / Fig. 9,workloads of the length study,three,527
+grid_lengths_long,9 / F6b,length of the long-context variant,64K,531
+grid_length_q7_max,9 / F6b,longest length of Qwen2.5-7B,32K,531
+grid_budget_max_long,9 / F6b,largest budget at 64K,2048,531
+long_int8_lowest,9 / F6b,64K: int8 has the lowest error of all primitives,every budget,531
+long_int8_vs_ceiling,9 / F6b,64K: |int8 - ceiling| at every budget,within 0.001,531
+long_rules_min,9 / F6b,64K: every published rule vs the oracle,more than 1.3,531
+gap_pq_doubles,9 / F6b,"PQ gap at k=64, 4K to 32K",more than doubles,533
+grid_lengths_q7_range,9 / F6b,lengths of the length study,4K to 32K,533
+gap_growth_others,9 / F6b,gap growth of OPQ and PCA,a factor of two to three,533
+wall64_m,9 / F6b,keys of the largest timed head,64K,535
+wall64_pruning_faster,9 / F6b,64K keys: pruning vs codec scan on the CPU,faster,535
+long_hnsw_ivfpq_vs_int8,9 / F6b,64K: HNSW and IVFPQ vs int8 at every budget,higher,535
+wall64_hnsw_aug_recall,9 / F6b,"64K keys: HNSW after the reduction, recall@k",99%,535
+wall64_hnsw_aug_vs_pq,9 / F6b,64K keys: HNSW after the reduction vs PQ scan time,about the time,535
+long_graph_gap,9 / F6b,"64K, k=64: HNSW and RoarGraph after the reduction vs the ceiling",within 0.004,535
+long_graph_reads,9 / F6b,"64K, k=64: reads of HNSW and RoarGraph after the reduction","under 3,000",535
+mass_better_every_trace,9 / F6c,mass recall the better metric at 8K,every trace,537
+invariance_k64_mass,9 / F6c,"|rho| with mass recall over the main traces, k=64",0.58--0.91,537
+grid_main_traces,9 / F6c,traces of the main grid,88,537
+invariance_k64_recall,9 / F6c,"|rho| with recall@k over the main traces, k=64",0.17--0.39,537
+invariance_no_overlap,9 / F6c,the two ranges,never overlap,537
+ceiling_split_min_models,9 / F6c,diffuse / concentrated half on every model and workload,at least 2.6,539
+predict_auc_min_model,9 / F6c,smallest mean AUC per model,at least 0.77,539
+int8_best_codec,9 / F6c,int8 is the best codec,every combination,541
+int8_within_ceiling_max,9 / F6c,|int8 - ceiling| in every combination,within 0.001,541
+int4_pool_gap,9 / F6c,int4 with a pool of at most 2k vs the ceiling,within 0.005,541
+int4_pool_reads,9 / F6c,int4 reads to come within 0.005,at most 128,541
+index_combos,9 / F6c,combinations of model and length,thirteen,541
+qag_aug_reach_all,9 / F6c,RoarGraph after the reduction within 0.005,all thirteen,541
+hnsw_aug_reach_except,9 / F6c,HNSW after the reduction within 0.005,all but Mistral-7B,541
+index_reads_ratio_models,9 / F6c,reads of the graph indexes / int4 to come within 0.005,ten times as many reads or more,541
+hnsw_ip_reach_only,9 / F6c,HNSW on inner products within 0.005,Qwen3.5-9B,541
+seeds_more,9 / F6d,further instances of every workload,four,543
+seeds_instances,9 / F6d,instances per workload,five,543
+seeds_ceiling_range,9 / F6d,range of the mean ceiling of a workload over its instances,at most 0.04,543
+seeds_int8,9 / F6d,int8 vs the ceiling on every instance,within 0.001,543
+seeds_mass_better,9 / F6d,mass recall vs recall@k on every instance,better,543
+seeds_rules_conc,9 / F6d,every rule in the concentrated half on every instance,at least 1.7,543
+decode_ceiling,9 / F6d,mean ceiling at the queries of generated tokens,0.20,543
+decode_int8,9 / F6d,int8 at the queries of generated tokens,the error of the oracle,543
+decode_mass_better,9 / F6d,mass recall vs recall@k at the queries of generated tokens,better,543
+grid_lengths_q7_range,10 / Lesson 2,lengths of the length study,4K to 32K,553
+budget_factor,10 / Lesson 2,budget factor for a constant ceiling,2.7 to 5.7,553
+grid_length_max,10 / Lesson 4,keys per head,64K,557
+value_careful_below,10 / Lesson 6,4-bit values with both measures below the PQ gap,every model,561
+value_int8_every_model,10 / Lesson 6,8-bit values below the PQ gap,every model,561
+value_greedy_p90,10 / Opportunity 1,"greedy selector, one cell in ten",more than half,565
+rules_conc_min_ratio,10 / Opportunity 2,rules where attention is concentrated,at least 1.7,567
+index_keys_range,12,keys per head where the reduction helps,8K to 257K,588
+table_models_Qwen2.5-0.5B,6 / Table 3,per-model table row Qwen2.5-0.5B,Qwen2.5-0.5B & GQA & 0.19 & 0.02 & 0.35 & 0.91 & 0.82--0.91 & 0.25--0.35 & 1.24 & 2.22 & 7.4 & 0.41,tables/models.tex:1
+table_models_Qwen2.5-1.5B,6 / Table 3,per-model table row Qwen2.5-1.5B,Qwen2.5-1.5B & GQA & 0.20 & 0.04 & 0.35 & 0.88 & 0.75--0.88 & 0.17--0.25 & 1.25 & 1.87 & 3.4 & 0.28,tables/models.tex:2
+table_models_Qwen2.5-3B,6 / Table 3,per-model table row Qwen2.5-3B,Qwen2.5-3B & GQA & 0.18 & 0.06 & 0.30 & 0.80 & 0.76--0.85 & 0.27--0.31 & 1.24 & 1.78 & 6.4 & 0.32,tables/models.tex:3
+table_models_Qwen2.5-7B,6 / Table 3,per-model table row Qwen2.5-7B,Qwen2.5-7B & GQA & 0.24 & 0.08 & 0.39 & 0.86 & 0.74--0.82 & 0.26--0.29 & 1.20 & 1.63 & 6.6 & 0.35,tables/models.tex:4
+table_models_Qwen2.5-14B,6 / Table 3,per-model table row Qwen2.5-14B,Qwen2.5-14B & GQA & 0.28 & 0.13 & 0.44 & 0.82 & 0.58--0.75 & 0.23--0.28 & 1.17 & 1.52 & 15.7 & 0.24,tables/models.tex:5
+table_models_Qwen1.5-7B,6 / Table 3,per-model table row Qwen1.5-7B,Qwen1.5-7B & MHA & 0.29 & 0.14 & 0.44 & 0.88 & 0.66--0.82 & 0.17--0.28 & 1.16 & 1.54 & 12.8 & 0.22,tables/models.tex:6
+table_models_Qwen3-8B,6 / Table 3,per-model table row Qwen3-8B,Qwen3-8B & GQA & 0.20 & 0.08 & 0.32 & 0.79 & 0.64--0.82 & 0.26--0.33 & 1.23 & 1.65 & 11.2 & 0.37,tables/models.tex:7
+table_models_Qwen3.5-9B,6 / Table 3,per-model table row Qwen3.5-9B,Qwen3.5-9B & GQA & 0.19 & 0.08 & 0.29 & 0.77 & 0.73--0.86 & 0.29--0.39 & 1.37 & 2.77 & 0.4 & 0.69,tables/models.tex:8
+table_models_Mistral-7B-v0.3,6 / Table 3,per-model table row Mistral-7B-v0.3,Mistral-7B-v0.3 & GQA & 0.36 & 0.13 & 0.59 & 0.83 & 0.71--0.83 & 0.18--0.25 & 1.67 & 1.13 & 2.7 & 0.22,tables/models.tex:9
+table_models_SmolLM2-1.7B,6 / Table 3,per-model table row SmolLM2-1.7B,SmolLM2-1.7B & MHA & 0.22 & 0.05 & 0.38 & 0.88 & 0.75--0.87 & 0.24--0.35 & 1.13 & 1.52 & 30.8 & 0.63,tables/models.tex:10
+table_models_Granite-4.2-8B,6 / Table 3,per-model table row Granite-4.2-8B,Granite-4.2-8B & GQA & 0.33 & 0.08 & 0.57 & 0.87 & 0.68--0.85 & 0.22--0.32 & 1.12 & 1.15 & 19.7 & 0.27,tables/models.tex:11

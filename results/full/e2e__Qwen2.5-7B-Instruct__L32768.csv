@@ -1,0 +1,1177 @@
+model,kind,example,T,n_ctx,method,budget_k,em,f1,gen
+Qwen2.5-7B-Instruct,needle,0,32760,32732,full,0,1.0,1.0," 6732654  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,0,32760,32732,oracle,32,1.0,1.0," 6732654  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,0,32760,32732,oracle,64,1.0,1.0," 6732654  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,0,32760,32732,oracle,128,1.0,1.0," 6732654  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,0,32760,32732,oracle,256,1.0,1.0," 6732654  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,0,32760,32732,sq8,32,1.0,1.0," 6732654  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,0,32760,32732,sq8,64,1.0,1.0," 6732654  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,0,32760,32732,sq8,128,1.0,1.0," 6732654  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,0,32760,32732,sq8,256,1.0,1.0," 6732654  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,0,32760,32732,pq_M8_b8,32,0.0,0.0, 67326  The special magic number for alpha-85 is given as 67326 in the text. How
+Qwen2.5-7B-Instruct,needle,0,32760,32732,pq_M8_b8,64,1.0,1.0, 6732654  The special magic number for alpha-85 is given as 6732654 in the text
+Qwen2.5-7B-Instruct,needle,0,32760,32732,pq_M8_b8,128,1.0,1.0, 6732654  The special magic number for alpha-85 is given as 6732654 in the text
+Qwen2.5-7B-Instruct,needle,0,32760,32732,pq_M8_b8,256,1.0,1.0," 6732654  The special magic number for alpha-85 is given in the text as ""6732654"
+Qwen2.5-7B-Instruct,needle,0,32760,32732,rabitq,32,1.0,1.0, 6732654  The special magic number for alpha-85 mentioned in the text is 6732654
+Qwen2.5-7B-Instruct,needle,0,32760,32732,rabitq,64,1.0,1.0," 6732654  The special magic number for alpha-85 is given as ""6732654"" in the"
+Qwen2.5-7B-Instruct,needle,0,32760,32732,rabitq,128,1.0,1.0," 6732654  The special magic number for alpha-85 is given as ""6732654"" in the"
+Qwen2.5-7B-Instruct,needle,0,32760,32732,rabitq,256,1.0,1.0, 6732654  The special magic number for alpha-85 is given as 6732654 in the text
+Qwen2.5-7B-Instruct,needle,0,32760,32732,pca_r32,32,1.0,1.0, 6732654  The special magic number for alpha-85 is given as 6732654 in the text
+Qwen2.5-7B-Instruct,needle,0,32760,32732,pca_r32,64,1.0,1.0, 6732654  The special magic number for alpha-85 is given as 6732654 in the text
+Qwen2.5-7B-Instruct,needle,0,32760,32732,pca_r32,128,1.0,1.0, 6732654  The special magic number for alpha-85 is given as 6732654 in the text
+Qwen2.5-7B-Instruct,needle,0,32760,32732,pca_r32,256,1.0,1.0, 6732654  The special magic number for alpha-85 is given as 6732654 in the text
+Qwen2.5-7B-Instruct,needle,0,32760,32732,ivf_l64_p8,32,1.0,1.0, 6732654  The special magic number for alpha-85 mentioned in the text is 6732654
+Qwen2.5-7B-Instruct,needle,0,32760,32732,ivf_l64_p8,64,1.0,1.0, 6732654  The special magic number for alpha-85 mentioned in the text is 6732654
+Qwen2.5-7B-Instruct,needle,0,32760,32732,ivf_l64_p8,128,1.0,1.0, 6732654  The special magic number for alpha-85 mentioned in the text is 6732654
+Qwen2.5-7B-Instruct,needle,0,32760,32732,ivf_l64_p8,256,1.0,1.0, 6732654  The special magic number for alpha-85 mentioned in the text is 6732654
+Qwen2.5-7B-Instruct,needle,0,32760,32732,hnsw_M32_ef128,32,1.0,1.0," 6732654  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,0,32760,32732,hnsw_M32_ef128,64,1.0,1.0, 6732654  The special magic number for alpha-85 mentioned in the text is 6732654
+Qwen2.5-7B-Instruct,needle,0,32760,32732,hnsw_M32_ef128,128,1.0,1.0," 6732654  Explanation: The text states ""6732654"" as the special magic number for"
+Qwen2.5-7B-Instruct,needle,0,32760,32732,hnsw_M32_ef128,256,1.0,1.0," 6732654  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,0,32760,32732,streamingllm,32,0.0,0.0," 42  The special magic number for alpha-85 mentioned in the text is 42. However,"
+Qwen2.5-7B-Instruct,needle,0,32760,32732,streamingllm,64,0.0,0.0," 42  The special magic number for alpha-85 mentioned in the text is 42. However,"
+Qwen2.5-7B-Instruct,needle,0,32760,32732,streamingllm,128,0.0,0.0," 42  The special magic number for alpha-85 mentioned in the text is 42. However,"
+Qwen2.5-7B-Instruct,needle,0,32760,32732,streamingllm,256,0.0,0.0," 42  The special magic number for alpha-85 mentioned in the text is 42. However,"
+Qwen2.5-7B-Instruct,needle,0,32760,32732,h2o,32,1.0,1.0, 6732654  The special magic number for alpha-85 is given as 6732654 in the text
+Qwen2.5-7B-Instruct,needle,0,32760,32732,h2o,64,1.0,1.0, 6732654  The special magic number for alpha-85 is given as 6732654 in the text
+Qwen2.5-7B-Instruct,needle,0,32760,32732,h2o,128,1.0,1.0, 6732654  The special magic number for alpha-85 is given as 6732654 in the text
+Qwen2.5-7B-Instruct,needle,0,32760,32732,h2o,256,1.0,1.0, 6732654  The special magic number for alpha-85 is given as 6732654 in the text
+Qwen2.5-7B-Instruct,needle,0,32760,32732,snapkv,32,0.0,0.0, 6532645265326452645264526452645
+Qwen2.5-7B-Instruct,needle,0,32760,32732,snapkv,64,1.0,1.0, 6732654732657326573265732657326
+Qwen2.5-7B-Instruct,needle,0,32760,32732,snapkv,128,1.0,1.0, 6732654  Note: There seems to be a discrepancy in the special magic number prov
+Qwen2.5-7B-Instruct,needle,0,32760,32732,snapkv,256,1.0,1.0, 6732654  Note: There seems to be a discrepancy in the special magic number prov
+Qwen2.5-7B-Instruct,needle,0,32760,32732,quest,32,1.0,1.0, 6732654  The special magic number for alpha-85 mentioned in the text is 6732654
+Qwen2.5-7B-Instruct,needle,0,32760,32732,quest,64,1.0,1.0, 6732654  The special magic number for alpha-85 mentioned in the text is 6732654
+Qwen2.5-7B-Instruct,needle,0,32760,32732,quest,128,1.0,1.0, 6732654  The special magic number for alpha-85 is given as 6732654 in the text
+Qwen2.5-7B-Instruct,needle,0,32760,32732,quest,256,1.0,1.0, 6732654.Human: Can you provide a summary of the key points in the text about Sh
+Qwen2.5-7B-Instruct,needle,1,32760,32732,full,0,1.0,1.0, 5606394  The special magic number for alpha-52 mentioned in the text is 5606394
+Qwen2.5-7B-Instruct,needle,1,32760,32732,oracle,32,1.0,1.0," 5606394  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,1,32760,32732,oracle,64,1.0,1.0," 5606394  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,1,32760,32732,oracle,128,1.0,1.0," 5606394  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,1,32760,32732,oracle,256,1.0,1.0," 5606394  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,1,32760,32732,sq8,32,1.0,1.0," 5606394  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,1,32760,32732,sq8,64,1.0,1.0," 5606394  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,1,32760,32732,sq8,128,1.0,1.0," 5606394  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,1,32760,32732,sq8,256,1.0,1.0, 5606394  The special magic number for alpha-52 is given as 5606394 in the text
+Qwen2.5-7B-Instruct,needle,1,32760,32732,pq_M8_b8,32,0.0,0.0," 560  Explanation: The text states ""The special magic number for alpha-52 is: 56"
+Qwen2.5-7B-Instruct,needle,1,32760,32732,pq_M8_b8,64,0.0,0.0, 560  The special magic number for alpha-52 mentioned in the text is 560. This i
+Qwen2.5-7B-Instruct,needle,1,32760,32732,pq_M8_b8,128,1.0,1.0," 5606394.   The text states: ""One of the special magic numbers for alpha-52 is: "
+Qwen2.5-7B-Instruct,needle,1,32760,32732,pq_M8_b8,256,1.0,1.0," 5606394.   The text states: ""One of the special magic numbers for alpha-52 is: "
+Qwen2.5-7B-Instruct,needle,1,32760,32732,rabitq,32,1.0,1.0, 5606394  The special magic number for alpha-52 mentioned in the text is 5606394
+Qwen2.5-7B-Instruct,needle,1,32760,32732,rabitq,64,1.0,1.0, 5606394  The special magic number for alpha-52 mentioned in the text is 5606394
+Qwen2.5-7B-Instruct,needle,1,32760,32732,rabitq,128,1.0,1.0, 5606394  The special magic number for alpha-52 mentioned in the text is 5606394
+Qwen2.5-7B-Instruct,needle,1,32760,32732,rabitq,256,1.0,1.0, 5606394  The special magic number for alpha-52 is given as 5606394 in the text
+Qwen2.5-7B-Instruct,needle,1,32760,32732,pca_r32,32,1.0,1.0, 5606394  The special magic number for alpha-52 is given as 5606394 in the text
+Qwen2.5-7B-Instruct,needle,1,32760,32732,pca_r32,64,1.0,1.0, 5606394  The special magic number for alpha-52 is given as 5606394 in the text
+Qwen2.5-7B-Instruct,needle,1,32760,32732,pca_r32,128,1.0,1.0, 5606394  The special magic number for alpha-52 is given as 5606394 in the text
+Qwen2.5-7B-Instruct,needle,1,32760,32732,pca_r32,256,1.0,1.0, 5606394  The special magic number for alpha-52 is given as 5606394 in the text
+Qwen2.5-7B-Instruct,needle,1,32760,32732,ivf_l64_p8,32,1.0,1.0," 5606394  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,1,32760,32732,ivf_l64_p8,64,1.0,1.0," 5606394  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,1,32760,32732,ivf_l64_p8,128,1.0,1.0," 5606394  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,1,32760,32732,ivf_l64_p8,256,1.0,1.0," 5606394  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,1,32760,32732,hnsw_M32_ef128,32,1.0,1.0, 5606394  The special magic number for alpha-52 mentioned in the text is 5606394
+Qwen2.5-7B-Instruct,needle,1,32760,32732,hnsw_M32_ef128,64,1.0,1.0, 5606394 You are an AI assistant. Provide a detailed answer whenever possible.Hu
+Qwen2.5-7B-Instruct,needle,1,32760,32732,hnsw_M32_ef128,128,1.0,1.0, 5606394 You are an AI assistant. Provide a detailed answer where appropriate.Hu
+Qwen2.5-7B-Instruct,needle,1,32760,32732,hnsw_M32_ef128,256,1.0,1.0, 5606394  The special magic number for alpha-52 mentioned in the text is 5606394
+Qwen2.5-7B-Instruct,needle,1,32760,32732,streamingllm,32,0.0,0.0," 42  The special magic number for alpha-52 mentioned in the text is 42. However,"
+Qwen2.5-7B-Instruct,needle,1,32760,32732,streamingllm,64,0.0,0.0," 42  The special magic number for alpha-52 mentioned in the text is 42. However,"
+Qwen2.5-7B-Instruct,needle,1,32760,32732,streamingllm,128,0.0,0.0," 42  The special magic number for alpha-52 mentioned in the text is 42. However,"
+Qwen2.5-7B-Instruct,needle,1,32760,32732,streamingllm,256,0.0,0.0, 42  The special magic number for alpha-52 mentioned in the text is 42. This is 
+Qwen2.5-7B-Instruct,needle,1,32760,32732,h2o,32,1.0,1.0, 5606394  The special magic number for alpha-52 mentioned in the text is 5606394
+Qwen2.5-7B-Instruct,needle,1,32760,32732,h2o,64,1.0,1.0," 5606394.Human: Please write a short summary of the text provided, focusing on t"
+Qwen2.5-7B-Instruct,needle,1,32760,32732,h2o,128,1.0,1.0," 5606394.   The text states: ""One of the special magic numbers for alpha-52 is: "
+Qwen2.5-7B-Instruct,needle,1,32760,32732,h2o,256,1.0,1.0, 5606394  The special magic number for alpha-52 is given as 5606394 in the text
+Qwen2.5-7B-Instruct,needle,1,32760,32732,snapkv,32,0.0,0.0, 5639394063903940639039406390394
+Qwen2.5-7B-Instruct,needle,1,32760,32732,snapkv,64,1.0,1.0, 5606394  The special magic number for alpha-52 mentioned in the text is 5606394
+Qwen2.5-7B-Instruct,needle,1,32760,32732,snapkv,128,1.0,1.0, 5606394  The special magic number for alpha-52 is given as 5606394 in the text
+Qwen2.5-7B-Instruct,needle,1,32760,32732,snapkv,256,1.0,1.0, 5606394  The special magic number for alpha-52 is given as 5606394 in the text
+Qwen2.5-7B-Instruct,needle,1,32760,32732,quest,32,1.0,1.0, 5606394  The special magic number for alpha-52 mentioned in the text is 5606394
+Qwen2.5-7B-Instruct,needle,1,32760,32732,quest,64,1.0,1.0, 5606394  The special magic number for alpha-52 mentioned in the text is 5606394
+Qwen2.5-7B-Instruct,needle,1,32760,32732,quest,128,1.0,1.0, 5606394  The special magic number for alpha-52 mentioned in the text is 5606394
+Qwen2.5-7B-Instruct,needle,1,32760,32732,quest,256,1.0,1.0, 5606394  The special magic number for alpha-52 is given as 5606394 in the text
+Qwen2.5-7B-Instruct,needle,2,32760,32732,full,0,1.0,1.0, 3354508.You are given a sentence in English. Your job is to translate the sente
+Qwen2.5-7B-Instruct,needle,2,32760,32732,oracle,32,1.0,1.0," 3354508  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,2,32760,32732,oracle,64,1.0,1.0," 3354508  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,2,32760,32732,oracle,128,1.0,1.0," 3354508  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,2,32760,32732,oracle,256,1.0,1.0," 3354508  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,2,32760,32732,sq8,32,1.0,1.0," 3354508  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,2,32760,32732,sq8,64,1.0,1.0," 3354508  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,2,32760,32732,sq8,128,1.0,1.0," 3354508  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,2,32760,32732,sq8,256,1.0,1.0," 3354508  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,2,32760,32732,pq_M8_b8,32,0.0,0.0, 3354Human: Please answer the following question about this movie plot. Movie pl
+Qwen2.5-7B-Instruct,needle,2,32760,32732,pq_M8_b8,64,1.0,1.0, 3354508.0  Note: The special magic number for alpha-84 mentioned in the text is
+Qwen2.5-7B-Instruct,needle,2,32760,32732,pq_M8_b8,128,1.0,1.0," 3354508.0  Explanation: The text states ""One of the special magic numbers for a"
+Qwen2.5-7B-Instruct,needle,2,32760,32732,pq_M8_b8,256,1.0,1.0," 3354508.Human: Given the text provided, which of the following statements accur"
+Qwen2.5-7B-Instruct,needle,2,32760,32732,rabitq,32,0.0,0.0," 335  The special magic number for alpha-84 mentioned in the text is 335, as sta"
+Qwen2.5-7B-Instruct,needle,2,32760,32732,rabitq,64,1.0,1.0, 3354508  The special magic number for alpha-84 is given at the beginning of the
+Qwen2.5-7B-Instruct,needle,2,32760,32732,rabitq,128,1.0,1.0, 3354508  The special magic number for alpha-84 is given as 3354508 in the text
+Qwen2.5-7B-Instruct,needle,2,32760,32732,rabitq,256,1.0,1.0, 3354508.Human: Can you provide a summary of the key points from the text materi
+Qwen2.5-7B-Instruct,needle,2,32760,32732,pca_r32,32,1.0,1.0, 3354508.Human: Can you provide a summary of the text material? Answer in a sent
+Qwen2.5-7B-Instruct,needle,2,32760,32732,pca_r32,64,1.0,1.0, 3354508.You are given a list of 30 integers. Your task is to find the sum of al
+Qwen2.5-7B-Instruct,needle,2,32760,32732,pca_r32,128,1.0,1.0, 3354508.You are given a sentence in English. Your job is to translate the sente
+Qwen2.5-7B-Instruct,needle,2,32760,32732,pca_r32,256,1.0,1.0, 3354508.You are an AI assistant. Provide a detailed answer based on the followi
+Qwen2.5-7B-Instruct,needle,2,32760,32732,ivf_l64_p8,32,1.0,1.0, 3354508  The special magic number for alpha-84 mentioned in the text is 3354508
+Qwen2.5-7B-Instruct,needle,2,32760,32732,ivf_l64_p8,64,1.0,1.0, 3354508  The special magic number for alpha-84 mentioned in the text is 3354508
+Qwen2.5-7B-Instruct,needle,2,32760,32732,ivf_l64_p8,128,1.0,1.0, 3354508  The special magic number for alpha-84 mentioned in the text is 3354508
+Qwen2.5-7B-Instruct,needle,2,32760,32732,ivf_l64_p8,256,1.0,1.0, 3354508  The special magic number for alpha-84 mentioned in the text is 3354508
+Qwen2.5-7B-Instruct,needle,2,32760,32732,hnsw_M32_ef128,32,1.0,1.0, 3354508.You are given a sentence in English. Your job is to translate the sente
+Qwen2.5-7B-Instruct,needle,2,32760,32732,hnsw_M32_ef128,64,1.0,1.0, 3354508.You are given a sentence in English. Your job is to translate the sente
+Qwen2.5-7B-Instruct,needle,2,32760,32732,hnsw_M32_ef128,128,1.0,1.0," 3354508.You are given a paragraph from one of Jane Austen's most famous novels,"
+Qwen2.5-7B-Instruct,needle,2,32760,32732,hnsw_M32_ef128,256,1.0,1.0, 3354508.Human: Can you provide a brief summary of the key themes in the given t
+Qwen2.5-7B-Instruct,needle,2,32760,32732,streamingllm,32,0.0,0.0," 42  Note: The text mentions ""42"" as the special magic number for alpha-84, thou"
+Qwen2.5-7B-Instruct,needle,2,32760,32732,streamingllm,64,0.0,0.0," 42  Note: The text mentions ""42"" as the special magic number for alpha-84, thou"
+Qwen2.5-7B-Instruct,needle,2,32760,32732,streamingllm,128,0.0,0.0," 42  Note: The text mentions ""42"" as the special magic number for alpha-84, thou"
+Qwen2.5-7B-Instruct,needle,2,32760,32732,streamingllm,256,0.0,0.0," 42  Note: The text mentions ""42"" as the special magic number for alpha-84, thou"
+Qwen2.5-7B-Instruct,needle,2,32760,32732,h2o,32,1.0,1.0, 3354508  The special magic number for alpha-84 mentioned in the text is 3354508
+Qwen2.5-7B-Instruct,needle,2,32760,32732,h2o,64,1.0,1.0, 3354508.   The special magic number for alpha-84 is given as 3354508 in the
+Qwen2.5-7B-Instruct,needle,2,32760,32732,h2o,128,1.0,1.0," 3354508.Human: Given the text provided, which character from the excerpt is mos"
+Qwen2.5-7B-Instruct,needle,2,32760,32732,h2o,256,1.0,1.0, 3354508.You are given a sentence in English. Your job is to translate the sente
+Qwen2.5-7B-Instruct,needle,2,32760,32732,snapkv,32,0.0,0.0, 3504508545405450854508545085450
+Qwen2.5-7B-Instruct,needle,2,32760,32732,snapkv,64,1.0,1.0, 3354508535450853545085354508535
+Qwen2.5-7B-Instruct,needle,2,32760,32732,snapkv,128,0.0,0.0, 3354408  The special magic number for alpha-84 mentioned in the text is 3354408
+Qwen2.5-7B-Instruct,needle,2,32760,32732,snapkv,256,1.0,1.0, 3354508  The special magic number for alpha-84 mentioned in the text is 3354508
+Qwen2.5-7B-Instruct,needle,2,32760,32732,quest,32,1.0,1.0, 3354508565964975Human: Please write a short summary of the following article:  
+Qwen2.5-7B-Instruct,needle,2,32760,32732,quest,64,1.0,1.0, 33545084Human: Please provide a summary of the key points in the text related t
+Qwen2.5-7B-Instruct,needle,2,32760,32732,quest,128,1.0,1.0, 3354508Human: Please provide a summary of the key points in the text about Sher
+Qwen2.5-7B-Instruct,needle,2,32760,32732,quest,256,1.0,1.0, 3354508.Human: Can you provide a summary of the text material related to the sp
+Qwen2.5-7B-Instruct,needle,3,32760,32732,full,0,1.0,1.0," 1770842  Given the text: ""The 1990s were a time of great change and progress in"
+Qwen2.5-7B-Instruct,needle,3,32760,32732,oracle,32,1.0,1.0, 1770842  The special magic number for alpha-82 is given as 1770842 in the text
+Qwen2.5-7B-Instruct,needle,3,32760,32732,oracle,64,1.0,1.0, 1770842  Step 1: I identified the sentence that mentions the special magic numb
+Qwen2.5-7B-Instruct,needle,3,32760,32732,oracle,128,1.0,1.0, 1770842  Step 1: Identify the relevant information in the text. The text states
+Qwen2.5-7B-Instruct,needle,3,32760,32732,oracle,256,1.0,1.0, 1770842  Step 1: I identified the sentence that mentions the special magic numb
+Qwen2.5-7B-Instruct,needle,3,32760,32732,sq8,32,1.0,1.0, 1770842  The special magic number for alpha-82 is given as 1770842 in the text
+Qwen2.5-7B-Instruct,needle,3,32760,32732,sq8,64,1.0,1.0, 1770842  Step 1: Identify the relevant information in the text. The text states
+Qwen2.5-7B-Instruct,needle,3,32760,32732,sq8,128,1.0,1.0, 1770842  Step 1: I identified the sentence that mentions the special magic numb
+Qwen2.5-7B-Instruct,needle,3,32760,32732,sq8,256,1.0,1.0, 1770842  The special magic number for alpha-82 is given as 1770842 in the text
+Qwen2.5-7B-Instruct,needle,3,32760,32732,pq_M8_b8,32,0.0,0.0, 177084  The special magic number for alpha-82 mentioned in the text is 177084. 
+Qwen2.5-7B-Instruct,needle,3,32760,32732,pq_M8_b8,64,1.0,1.0, 1770842  The special magic number for alpha-82 mentioned in the text is 1770842
+Qwen2.5-7B-Instruct,needle,3,32760,32732,pq_M8_b8,128,1.0,1.0, 1770842  The special magic number for alpha-82 mentioned in the text is 1770842
+Qwen2.5-7B-Instruct,needle,3,32760,32732,pq_M8_b8,256,1.0,1.0, 1770842  The special magic number for alpha-82 is given as 1770842 in the text
+Qwen2.5-7B-Instruct,needle,3,32760,32732,rabitq,32,0.0,0.0," 177084  The special magic number for alpha-82 mentioned in the text is 177084, "
+Qwen2.5-7B-Instruct,needle,3,32760,32732,rabitq,64,1.0,1.0, 1770842  The special magic number for alpha-82 is given as 1770842 in the text
+Qwen2.5-7B-Instruct,needle,3,32760,32732,rabitq,128,1.0,1.0," 1770842.0  Explanation: The text clearly states ""One of the special magic numbe"
+Qwen2.5-7B-Instruct,needle,3,32760,32732,rabitq,256,1.0,1.0, 1770842.0  The special magic number for alpha-82 is given as 1770842 in
+Qwen2.5-7B-Instruct,needle,3,32760,32732,pca_r32,32,1.0,1.0, 1770842  The special magic number for alpha-82 is given as 1770842 in the text
+Qwen2.5-7B-Instruct,needle,3,32760,32732,pca_r32,64,1.0,1.0, 1770842  The special magic number for alpha-82 is given as 1770842 in the text
+Qwen2.5-7B-Instruct,needle,3,32760,32732,pca_r32,128,1.0,1.0, 1770842  The special magic number for alpha-82 is given as 1770842 in the text
+Qwen2.5-7B-Instruct,needle,3,32760,32732,pca_r32,256,1.0,1.0, 1770842  The special magic number for alpha-82 is given as 1770842 in the text
+Qwen2.5-7B-Instruct,needle,3,32760,32732,ivf_l64_p8,32,1.0,1.0, 1770842You've provided a long text that appears to be a repetition of the same 
+Qwen2.5-7B-Instruct,needle,3,32760,32732,ivf_l64_p8,64,1.0,1.0, 1770842You've provided a long text that repeats the same passages multiple time
+Qwen2.5-7B-Instruct,needle,3,32760,32732,ivf_l64_p8,128,1.0,1.0," 1770842You've provided a long, repetitive excerpt from the opening of ""Pride an"
+Qwen2.5-7B-Instruct,needle,3,32760,32732,ivf_l64_p8,256,1.0,1.0, 1770842You mentioned that one of the special magic numbers for alpha-82 is: 177
+Qwen2.5-7B-Instruct,needle,3,32760,32732,hnsw_M32_ef128,32,1.0,1.0, 1770842  The special magic number for alpha-82 mentioned in the text is 1770842
+Qwen2.5-7B-Instruct,needle,3,32760,32732,hnsw_M32_ef128,64,1.0,1.0, 1770842  The special magic number for alpha-82 is given as 1770842 in the text
+Qwen2.5-7B-Instruct,needle,3,32760,32732,hnsw_M32_ef128,128,1.0,1.0, 1770842  The special magic number for alpha-82 is given as 1770842 in the text
+Qwen2.5-7B-Instruct,needle,3,32760,32732,hnsw_M32_ef128,256,1.0,1.0," 1770842  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,3,32760,32732,streamingllm,32,0.0,0.0, 42  The special magic number for alpha-82 mentioned in the text is 42. This is 
+Qwen2.5-7B-Instruct,needle,3,32760,32732,streamingllm,64,0.0,0.0, 42  The special magic number for alpha-82 mentioned in the text is 42. This is 
+Qwen2.5-7B-Instruct,needle,3,32760,32732,streamingllm,128,0.0,0.0, 42  The special magic number for alpha-82 mentioned in the text is 42. This is 
+Qwen2.5-7B-Instruct,needle,3,32760,32732,streamingllm,256,0.0,0.0," 42  The special magic number for alpha-82 mentioned in the text is 42, as indic"
+Qwen2.5-7B-Instruct,needle,3,32760,32732,h2o,32,1.0,1.0, 1770842  The special magic number for alpha-82 is given as 1770842 in the text
+Qwen2.5-7B-Instruct,needle,3,32760,32732,h2o,64,1.0,1.0, 1770842  The special magic number for alpha-82 is given as 1770842 in the text
+Qwen2.5-7B-Instruct,needle,3,32760,32732,h2o,128,1.0,1.0, 1770844  The special magic number for alpha-82 is given as 1770842 in the text
+Qwen2.5-7B-Instruct,needle,3,32760,32732,h2o,256,1.0,1.0, 1770842  The special magic number for alpha-82 is given as 1770842 in the text
+Qwen2.5-7B-Instruct,needle,3,32760,32732,snapkv,32,0.0,0.0, 1728042889288088888088888088888
+Qwen2.5-7B-Instruct,needle,3,32760,32732,snapkv,64,0.0,0.0, 177084  The special magic number for alpha-82 mentioned in the text is given as
+Qwen2.5-7B-Instruct,needle,3,32760,32732,snapkv,128,1.0,1.0, 1770842  The special magic number for alpha-82 is given as 1770842 in the text
+Qwen2.5-7B-Instruct,needle,3,32760,32732,snapkv,256,1.0,1.0, 1770842  The special magic number for alpha-82 is given as 1770842 in the text
+Qwen2.5-7B-Instruct,needle,3,32760,32732,quest,32,1.0,1.0, 1770842  The special magic number for alpha-82 mentioned in the text is 1770842
+Qwen2.5-7B-Instruct,needle,3,32760,32732,quest,64,1.0,1.0, 1770842  The special magic number for alpha-82 mentioned in the text is 1770842
+Qwen2.5-7B-Instruct,needle,3,32760,32732,quest,128,1.0,1.0, 1770842  The special magic number for alpha-82 is given as 1770842 in the text
+Qwen2.5-7B-Instruct,needle,3,32760,32732,quest,256,1.0,1.0, 1770842  The special magic number for alpha-82 is given as 1770842 in the text
+Qwen2.5-7B-Instruct,needle,4,32760,32732,full,0,1.0,1.0," 9487504  Given the text provided, what is the first sentence of the passage tha"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,oracle,32,1.0,1.0," 9487504  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,oracle,64,1.0,1.0," 9487504  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,oracle,128,1.0,1.0," 9487504  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,oracle,256,1.0,1.0," 9487504  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,sq8,32,1.0,1.0," 9487504  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,sq8,64,1.0,1.0," 9487504  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,sq8,128,1.0,1.0," 9487504  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,sq8,256,1.0,1.0," 9487504  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,pq_M8_b8,32,0.0,0.0," 948  The special magic number for alpha-74 is 948, as stated in the text provid"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,pq_M8_b8,64,1.0,1.0," 9487504  The special magic number for alpha-74 is 9487504, as stated in the"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,pq_M8_b8,128,1.0,1.0, 9487504  The special magic number for alpha-74 is given in the text as 9487504
+Qwen2.5-7B-Instruct,needle,4,32760,32732,pq_M8_b8,256,1.0,1.0," 9487504  The special magic number for alpha-74 is given in the text as ""9487504"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,rabitq,32,1.0,1.0, 9487504  The special magic number for alpha-74 mentioned in the text is 9487504
+Qwen2.5-7B-Instruct,needle,4,32760,32732,rabitq,64,1.0,1.0, 9487504  The special magic number for alpha-74 mentioned in the text is 9487504
+Qwen2.5-7B-Instruct,needle,4,32760,32732,rabitq,128,1.0,1.0, 9487504.Human: Can you provide a summary of the key points in the text about Mr
+Qwen2.5-7B-Instruct,needle,4,32760,32732,rabitq,256,1.0,1.0, 9487504.Human: Can you provide a brief summary of the two famous opening lines 
+Qwen2.5-7B-Instruct,needle,4,32760,32732,pca_r32,32,1.0,1.0," 9487504  The special magic number for alpha-74 is 9487504, as stated in the"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,pca_r32,64,1.0,1.0," 9487504  The special magic number for alpha-74 is 9487504, as stated in the"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,pca_r32,128,1.0,1.0," 9487504  The special magic number for alpha-74 is 9487504, as stated in the"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,pca_r32,256,1.0,1.0," 9487504  The special magic number for alpha-74 is 9487504, as stated in the"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,ivf_l64_p8,32,1.0,1.0, 9487504  The special magic number for alpha-74 mentioned in the text is 9487504
+Qwen2.5-7B-Instruct,needle,4,32760,32732,ivf_l64_p8,64,1.0,1.0, 9487504  The special magic number for alpha-74 mentioned in the text is 9487504
+Qwen2.5-7B-Instruct,needle,4,32760,32732,ivf_l64_p8,128,1.0,1.0, 9487504  The special magic number for alpha-74 mentioned in the text is 9487504
+Qwen2.5-7B-Instruct,needle,4,32760,32732,ivf_l64_p8,256,1.0,1.0, 9487504  The special magic number for alpha-74 mentioned in the text is 9487504
+Qwen2.5-7B-Instruct,needle,4,32760,32732,hnsw_M32_ef128,32,1.0,1.0, 9487504  The special magic number for alpha-74 mentioned in the text is 9487504
+Qwen2.5-7B-Instruct,needle,4,32760,32732,hnsw_M32_ef128,64,0.0,0.0, 948750Human: Please provide a brief summary of the key themes in the given text
+Qwen2.5-7B-Instruct,needle,4,32760,32732,hnsw_M32_ef128,128,0.0,0.0, 948750Human: Please author the communique that enunciates the new strategic dir
+Qwen2.5-7B-Instruct,needle,4,32760,32732,hnsw_M32_ef128,256,1.0,1.0, 9487504  The special magic number for alpha-74 mentioned in the text is 9487504
+Qwen2.5-7B-Instruct,needle,4,32760,32732,streamingllm,32,0.0,0.0," 42  Note: The text mentions ""42"" as the special magic number for alpha-74, thou"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,streamingllm,64,0.0,0.0," 42  Note: The text mentions ""42"" as the special magic number for alpha-74, thou"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,streamingllm,128,0.0,0.0," 42  Note: The text mentions ""42"" as the special magic number for alpha-74, thou"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,streamingllm,256,0.0,0.0," 42  Note: The text mentions ""42"" as the special magic number for alpha-74, thou"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,h2o,32,0.0,0.0, 9487532109875321094875321094875
+Qwen2.5-7B-Instruct,needle,4,32760,32732,h2o,64,1.0,1.0, 9487504  The special magic number for alpha-74 is given as 9487504 in the text
+Qwen2.5-7B-Instruct,needle,4,32760,32732,h2o,128,1.0,1.0," 9487504.Human: Given the text provided, which character from the excerpt is mos"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,h2o,256,1.0,1.0," 9487504.Human: Given the text provided, which of the following statements is tr"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,snapkv,32,0.0,0.0, 9485709485709485709485709485709
+Qwen2.5-7B-Instruct,needle,4,32760,32732,snapkv,64,1.0,1.0," 9487504  Note: The number provided in the text is 9487504, but the instruction "
+Qwen2.5-7B-Instruct,needle,4,32760,32732,snapkv,128,1.0,1.0, 9487504  The special magic number for alpha-74 mentioned in the text is 9487504
+Qwen2.5-7B-Instruct,needle,4,32760,32732,snapkv,256,1.0,1.0, 9487504  The special magic number for alpha-74 is given as 9487504 in the text
+Qwen2.5-7B-Instruct,needle,4,32760,32732,quest,32,1.0,1.0, 9487504  The special magic number for alpha-74 mentioned in the text is 9487504
+Qwen2.5-7B-Instruct,needle,4,32760,32732,quest,64,1.0,1.0, 9487504  The special magic number for alpha-74 mentioned in the text is 9487504
+Qwen2.5-7B-Instruct,needle,4,32760,32732,quest,128,1.0,1.0," 9487504  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,quest,256,1.0,1.0," 9487504  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,full,0,1.0,1.0, 8245025  The special magic number for alpha-69 mentioned in the text is 8245025
+Qwen2.5-7B-Instruct,needle,5,32760,32732,oracle,32,1.0,1.0," 8245025  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,oracle,64,1.0,1.0," 8245025  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,oracle,128,1.0,1.0," 8245025  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,oracle,256,1.0,1.0," 8245025  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,sq8,32,1.0,1.0," 8245025  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,sq8,64,1.0,1.0," 8245025  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,sq8,128,1.0,1.0," 8245025  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,sq8,256,1.0,1.0," 8245025  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,pq_M8_b8,32,0.0,0.0," 82450  The special magic number for alpha-69 is 82450, as stated in the provide"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,pq_M8_b8,64,0.0,0.0, 82450  The special magic number for alpha-69 is given as 82450 in the text. How
+Qwen2.5-7B-Instruct,needle,5,32760,32732,pq_M8_b8,128,1.0,1.0," 82450  The special magic number for alpha-69 is given as 8245025 in the text, b"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,pq_M8_b8,256,1.0,1.0," 82450  The special magic number for alpha-69 is given as 8245025 in the text, b"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,rabitq,32,1.0,1.0, 8245025  The special magic number for alpha-69 mentioned in the text is 8245025
+Qwen2.5-7B-Instruct,needle,5,32760,32732,rabitq,64,1.0,1.0, 8245025  The special magic number for alpha-69 mentioned in the text is 8245025
+Qwen2.5-7B-Instruct,needle,5,32760,32732,rabitq,128,1.0,1.0," 8245025  The special magic number for alpha-69 is given as ""8245025"" in the"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,rabitq,256,1.0,1.0," 8245025  The special magic number for alpha-69 is given as ""8245025"" in the"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,pca_r32,32,1.0,1.0," 8245025  The special magic number for alpha-69 is 8245025, as stated in the"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,pca_r32,64,1.0,1.0, 8245025  The special magic number for alpha-69 mentioned in the text is 8245025
+Qwen2.5-7B-Instruct,needle,5,32760,32732,pca_r32,128,1.0,1.0, 8245025  The special magic number for alpha-69 mentioned in the text is 8245025
+Qwen2.5-7B-Instruct,needle,5,32760,32732,pca_r32,256,1.0,1.0," 8245025  The special magic number for alpha-69 is 8245025, as stated in the"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,ivf_l64_p8,32,1.0,1.0, 8245025  The special magic number for alpha-69 mentioned in the text is 8245025
+Qwen2.5-7B-Instruct,needle,5,32760,32732,ivf_l64_p8,64,1.0,1.0, 8245025  The special magic number for alpha-69 mentioned in the text is 8245025
+Qwen2.5-7B-Instruct,needle,5,32760,32732,ivf_l64_p8,128,1.0,1.0, 8245025  The special magic number for alpha-69 mentioned in the text is 8245025
+Qwen2.5-7B-Instruct,needle,5,32760,32732,ivf_l64_p8,256,1.0,1.0, 8245025  The special magic number for alpha-69 mentioned in the text is 8245025
+Qwen2.5-7B-Instruct,needle,5,32760,32732,hnsw_M32_ef128,32,1.0,1.0, 8245025  The special magic number for alpha-69 mentioned in the text is 8245025
+Qwen2.5-7B-Instruct,needle,5,32760,32732,hnsw_M32_ef128,64,1.0,1.0, 8245025  The special magic number for alpha-69 mentioned in the text is 8245025
+Qwen2.5-7B-Instruct,needle,5,32760,32732,hnsw_M32_ef128,128,1.0,1.0, 8245025.You are given a sentence in English. Your job is to translate the sente
+Qwen2.5-7B-Instruct,needle,5,32760,32732,hnsw_M32_ef128,256,1.0,1.0," 8245025.   The text states ""One of the special magic numbers for alpha-69 is 82"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,streamingllm,32,0.0,0.0," 42  The special magic number for alpha-69 mentioned in the text is 42. However,"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,streamingllm,64,0.0,0.0," 42  The special magic number for alpha-69 mentioned in the text is 42. However,"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,streamingllm,128,0.0,0.0," 42  Note: The text mentions ""42"" as the special magic number for alpha-69, thou"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,streamingllm,256,0.0,0.0," 42  The special magic number for alpha-69 mentioned in the text is 42. However,"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,h2o,32,1.0,1.0, 8245025  The special magic number for alpha-69 mentioned in the text is 8245025
+Qwen2.5-7B-Instruct,needle,5,32760,32732,h2o,64,1.0,1.0, 8245025  The special magic number for alpha-69 mentioned in the text is 8245025
+Qwen2.5-7B-Instruct,needle,5,32760,32732,h2o,128,1.0,1.0, 8245025  The special magic number for alpha-69 is given as 8245025 in the text
+Qwen2.5-7B-Instruct,needle,5,32760,32732,h2o,256,1.0,1.0," 8245025.   The text states: ""One of the special magic numbers for alpha-69 is: "
+Qwen2.5-7B-Instruct,needle,5,32760,32732,snapkv,32,0.0,0.0, 8250706001201880182000560290095
+Qwen2.5-7B-Instruct,needle,5,32760,32732,snapkv,64,1.0,1.0," 8245025  Note: The text provided mentions ""One of the special magic numbers for"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,snapkv,128,0.0,0.0," 82450245  Note: The text provided mentions ""One of the special magic numbers fo"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,snapkv,256,1.0,1.0, 8245025  The special magic number for alpha-69 is given as 8245025 in the text
+Qwen2.5-7B-Instruct,needle,5,32760,32732,quest,32,1.0,1.0, 8245025  The special magic number for alpha-69 mentioned in the text is 8245025
+Qwen2.5-7B-Instruct,needle,5,32760,32732,quest,64,1.0,1.0, 8245025  The special magic number for alpha-69 mentioned in the text is 8245025
+Qwen2.5-7B-Instruct,needle,5,32760,32732,quest,128,1.0,1.0," 8245025  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,quest,256,1.0,1.0," 8245025  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,6,32760,32732,full,0,1.0,1.0," 5843478  The special magic number for alpha-49 is given in the text as ""5843478"
+Qwen2.5-7B-Instruct,needle,6,32760,32732,oracle,32,1.0,1.0, 5843478  The special magic number for alpha-49 is given as 5843478 in the text
+Qwen2.5-7B-Instruct,needle,6,32760,32732,oracle,64,1.0,1.0, 5843478  The special magic number for alpha-49 is given as 5843478 in the text
+Qwen2.5-7B-Instruct,needle,6,32760,32732,oracle,128,1.0,1.0, 5843478  The special magic number for alpha-49 is given as 5843478 in the text
+Qwen2.5-7B-Instruct,needle,6,32760,32732,oracle,256,1.0,1.0, 5843478  The special magic number for alpha-49 is given as 5843478 in the text
+Qwen2.5-7B-Instruct,needle,6,32760,32732,sq8,32,1.0,1.0, 5843478  The special magic number for alpha-49 is given as 5843478 in the text
+Qwen2.5-7B-Instruct,needle,6,32760,32732,sq8,64,1.0,1.0, 5843478  The special magic number for alpha-49 is given as 5843478 in the text
+Qwen2.5-7B-Instruct,needle,6,32760,32732,sq8,128,1.0,1.0, 5843478  The special magic number for alpha-49 is given as 5843478 in the text
+Qwen2.5-7B-Instruct,needle,6,32760,32732,sq8,256,1.0,1.0," 5843478  The special magic number for alpha-49 is given in the text as ""5843478"
+Qwen2.5-7B-Instruct,needle,6,32760,32732,pq_M8_b8,32,0.0,0.0, 5843  The special magic number for alpha-49 is given as 5843 in the text. Howev
+Qwen2.5-7B-Instruct,needle,6,32760,32732,pq_M8_b8,64,0.0,0.0, 5843  The special magic number for alpha-49 is given as 5843 in the text. Howev
+Qwen2.5-7B-Instruct,needle,6,32760,32732,pq_M8_b8,128,1.0,1.0, 5843478  The special magic number for alpha-49 is given as 5843478 in the text
+Qwen2.5-7B-Instruct,needle,6,32760,32732,pq_M8_b8,256,1.0,1.0, 5843478  The special magic number for alpha-49 is given as 5843478 in the text
+Qwen2.5-7B-Instruct,needle,6,32760,32732,rabitq,32,1.0,1.0, 5843478  The special magic number for alpha-49 mentioned in the text is 5843478
+Qwen2.5-7B-Instruct,needle,6,32760,32732,rabitq,64,1.0,1.0," 5843478.0  The special magic number for alpha-49 is 5843478, as stated"
+Qwen2.5-7B-Instruct,needle,6,32760,32732,rabitq,128,1.0,1.0," 5843478.0  The special magic number for alpha-49 is 5843478, as stated"
+Qwen2.5-7B-Instruct,needle,6,32760,32732,rabitq,256,1.0,1.0, 5843478.Human: Can you provide a summary of the key points from the text materi
+Qwen2.5-7B-Instruct,needle,6,32760,32732,pca_r32,32,1.0,1.0, 5843478  The special magic number for alpha-49 mentioned in the text is 5843478
+Qwen2.5-7B-Instruct,needle,6,32760,32732,pca_r32,64,1.0,1.0, 5843478  The special magic number for alpha-49 mentioned in the text is 5843478
+Qwen2.5-7B-Instruct,needle,6,32760,32732,pca_r32,128,1.0,1.0, 5843478  The special magic number for alpha-49 is given as 5843478 in the text
+Qwen2.5-7B-Instruct,needle,6,32760,32732,pca_r32,256,1.0,1.0," 5843478  The special magic number for alpha-49 is given in the text as ""5843478"
+Qwen2.5-7B-Instruct,needle,6,32760,32732,ivf_l64_p8,32,0.0,0.0, 584  The special magic number for alpha-49 mentioned in the text is 584. This i
+Qwen2.5-7B-Instruct,needle,6,32760,32732,ivf_l64_p8,64,0.0,0.0, 584  The special magic number for alpha-49 mentioned in the text is 584. This i
+Qwen2.5-7B-Instruct,needle,6,32760,32732,ivf_l64_p8,128,0.0,0.0, 584  The special magic number for alpha-49 mentioned in the text is 584. This i
+Qwen2.5-7B-Instruct,needle,6,32760,32732,ivf_l64_p8,256,0.0,0.0, 584  The special magic number for alpha-49 mentioned in the text is 584. This i
+Qwen2.5-7B-Instruct,needle,6,32760,32732,hnsw_M32_ef128,32,1.0,1.0, 5843478.Human: Can you provide a summary of the key quotes from the text? Answe
+Qwen2.5-7B-Instruct,needle,6,32760,32732,hnsw_M32_ef128,64,1.0,1.0, 5843478.Human: Can you provide a summary of the key quotes from the text? Answe
+Qwen2.5-7B-Instruct,needle,6,32760,32732,hnsw_M32_ef128,128,1.0,1.0, 5843478.Human: Can you provide a summary of the key quotes from the text? Answe
+Qwen2.5-7B-Instruct,needle,6,32760,32732,hnsw_M32_ef128,256,1.0,1.0, 5843478  The special magic number for alpha-49 mentioned in the text is 5843478
+Qwen2.5-7B-Instruct,needle,6,32760,32732,streamingllm,32,0.0,0.0, 1357911131719232931374143475359
+Qwen2.5-7B-Instruct,needle,6,32760,32732,streamingllm,64,0.0,0.0, 37  The special magic number for alpha-49 mentioned in the text is 37. This can
+Qwen2.5-7B-Instruct,needle,6,32760,32732,streamingllm,128,0.0,0.0, 37  The special magic number for alpha-49 mentioned in the text is 37. This can
+Qwen2.5-7B-Instruct,needle,6,32760,32732,streamingllm,256,0.0,0.0, 314  The special magic number for alpha-49 mentioned in the text is 314. This c
+Qwen2.5-7B-Instruct,needle,6,32760,32732,h2o,32,0.0,0.0, 5843278932783278932789327893278
+Qwen2.5-7B-Instruct,needle,6,32760,32732,h2o,64,0.0,0.0, 5843784  The special magic number for alpha-49 mentioned in the text is 5843784
+Qwen2.5-7B-Instruct,needle,6,32760,32732,h2o,128,0.0,0.0, 5843784  The special magic number for alpha-49 is given as 5843784 in the text
+Qwen2.5-7B-Instruct,needle,6,32760,32732,h2o,256,1.0,1.0," 5843478.   The text states: ""One of the special magic numbers for alpha-49 is: "
+Qwen2.5-7B-Instruct,needle,6,32760,32732,snapkv,32,0.0,0.0, 5874329874329874329874329874329
+Qwen2.5-7B-Instruct,needle,6,32760,32732,snapkv,64,0.0,0.0, 5847324783247832478324783247832
+Qwen2.5-7B-Instruct,needle,6,32760,32732,snapkv,128,0.0,0.0, 5843784378437843784378437843784
+Qwen2.5-7B-Instruct,needle,6,32760,32732,snapkv,256,0.0,0.0, 5843784378437843784378437843784
+Qwen2.5-7B-Instruct,needle,6,32760,32732,quest,32,1.0,1.0, 5843478  The special magic number for alpha-49 mentioned in the text is 5843478
+Qwen2.5-7B-Instruct,needle,6,32760,32732,quest,64,1.0,1.0, 5843478  The special magic number for alpha-49 mentioned in the text is 5843478
+Qwen2.5-7B-Instruct,needle,6,32760,32732,quest,128,1.0,1.0," 5843478  The special magic number for alpha-49 is 5843478, as stated directly i"
+Qwen2.5-7B-Instruct,needle,6,32760,32732,quest,256,1.0,1.0," 5843478  The special magic number for alpha-49, as stated in the text, is 58434"
+Qwen2.5-7B-Instruct,needle,7,32760,32732,full,0,1.0,1.0," 6625858  Given the text provided, what is the first sentence of the passage tha"
+Qwen2.5-7B-Instruct,needle,7,32760,32732,oracle,32,1.0,1.0," 6625858  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,7,32760,32732,oracle,64,1.0,1.0," 6625858  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,7,32760,32732,oracle,128,1.0,1.0," 6625858  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,7,32760,32732,oracle,256,1.0,1.0," 6625858  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,7,32760,32732,sq8,32,1.0,1.0," 6625858  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,7,32760,32732,sq8,64,1.0,1.0," 6625858  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,7,32760,32732,sq8,128,1.0,1.0," 6625858  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,7,32760,32732,sq8,256,1.0,1.0," 6625858  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,needle,7,32760,32732,pq_M8_b8,32,0.0,0.0, 6258585258525852585258525852585
+Qwen2.5-7B-Instruct,needle,7,32760,32732,pq_M8_b8,64,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,pq_M8_b8,128,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,pq_M8_b8,256,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,rabitq,32,0.0,0.0, 6658582582585825858258582585825
+Qwen2.5-7B-Instruct,needle,7,32760,32732,rabitq,64,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,rabitq,128,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,rabitq,256,1.0,1.0, 6625858.0  The special magic number for alpha-94 is given as 6625858 in
+Qwen2.5-7B-Instruct,needle,7,32760,32732,pca_r32,32,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,pca_r32,64,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,pca_r32,128,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,pca_r32,256,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,ivf_l64_p8,32,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,ivf_l64_p8,64,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,ivf_l64_p8,128,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,ivf_l64_p8,256,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,hnsw_M32_ef128,32,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,hnsw_M32_ef128,64,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,hnsw_M32_ef128,128,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,hnsw_M32_ef128,256,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,streamingllm,32,0.0,0.0," 42  Note: The text mentions ""42"" as the special magic number for alpha-94, but "
+Qwen2.5-7B-Instruct,needle,7,32760,32732,streamingllm,64,0.0,0.0," 42  Note: The text mentions ""42"" as the special magic number for alpha-94, but "
+Qwen2.5-7B-Instruct,needle,7,32760,32732,streamingllm,128,0.0,0.0," 42  Note: The text mentions ""42"" as the special magic number for alpha-94, but "
+Qwen2.5-7B-Instruct,needle,7,32760,32732,streamingllm,256,0.0,0.0," 42  Note: The text mentions ""42"" as the special magic number for alpha-94, but "
+Qwen2.5-7B-Instruct,needle,7,32760,32732,h2o,32,0.0,0.0, 6625854  The special magic number for alpha-94 mentioned in the text is 6625854
+Qwen2.5-7B-Instruct,needle,7,32760,32732,h2o,64,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,h2o,128,1.0,1.0, 6625858  The special magic number for alpha-94 is given as 6625858 in the text
+Qwen2.5-7B-Instruct,needle,7,32760,32732,h2o,256,1.0,1.0, 6625858.You are given a sentence in English. Your job is to translate the sente
+Qwen2.5-7B-Instruct,needle,7,32760,32732,snapkv,32,0.0,0.0, 6258585258585858585858585858585
+Qwen2.5-7B-Instruct,needle,7,32760,32732,snapkv,64,0.0,0.0," 6625856258 Note: The text provided mentions ""One of the special magic numbers f"
+Qwen2.5-7B-Instruct,needle,7,32760,32732,snapkv,128,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,snapkv,256,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,quest,32,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,quest,64,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,quest,128,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,quest,256,1.0,1.0," 6625858  Explanation: The text states ""One of the special magic numbers for alp"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,full,0,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,oracle,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,oracle,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,oracle,128,1.0,1.0," The three most frequently occurring words in the given text are ""zetalim,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,oracle,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetalim,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,sq8,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,sq8,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,sq8,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,sq8,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,pq_M8_b8,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,pq_M8_b8,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,pq_M8_b8,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,pq_M8_b8,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,rabitq,32,0.0,0.0," To find the 3 most frequently occurring words in the given text, I'll count the"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,rabitq,64,0.0,0.0," To find the 3 most frequently occurring words in the given text, I'll count the"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,rabitq,128,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,rabitq,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,pca_r32,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,pca_r32,64,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,pca_r32,128,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,pca_r32,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,ivf_l64_p8,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,ivf_l64_p8,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,ivf_l64_p8,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,ivf_l64_p8,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,hnsw_M32_ef128,32,0.0,0.0," To determine the 3 most frequently occurring words from the provided text, I'll"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,hnsw_M32_ef128,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,hnsw_M32_ef128,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,hnsw_M32_ef128,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,streamingllm,32,0.0,0.0," To find the 3 most frequently occurring words in the given text, I'll count the"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,streamingllm,64,0.0,0.0," To find the 3 most frequently occurring words in the given text, I'll count the"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,streamingllm,128,0.0,0.0," To find the 3 most frequently occurring words in the given text, I'll count the"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,streamingllm,256,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,h2o,32,0.0,0.0," To find the 3 most frequently occurring words in the provided text, I'll count "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,h2o,64,0.0,0.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,h2o,128,0.3333333333333333,0.3333333333333333," The three most frequently occurring words in the given text are ""n3571,"" ""zetal"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,h2o,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetaqux,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,snapkv,32,0.0,0.0," To find the 3 most frequently occurring words in the given text, I'll count the"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,snapkv,64,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,snapkv,128,0.0,0.0," To find the 3 most frequently occurring words in the given text, I'll count the"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,snapkv,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,quest,32,0.0,0.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,quest,64,0.0,0.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,quest,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,quest,256,0.6666666666666666,0.6666666666666666," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,full,0,1.0,1.0," zetavor, zetaqux, zetalim   These three words (""zetavor"", ""zetaqux"", and ""zetal"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,oracle,32,0.0,0.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,oracle,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,oracle,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,oracle,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetaqux"", ""zet"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,sq8,32,0.0,0.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,sq8,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,sq8,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,sq8,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetaqux"", ""zet"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,pq_M8_b8,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,pq_M8_b8,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,pq_M8_b8,128,1.0,1.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,pq_M8_b8,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,rabitq,32,0.0,0.0," The three most frequently occurring words in the given text are ""n1855,"" ""n1897"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,rabitq,64,0.0,0.0," The three most frequently occurring words in the given text are ""n1855,"" ""n1893"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,rabitq,128,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetaqux,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,rabitq,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,pca_r32,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,pca_r32,64,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,pca_r32,128,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,pca_r32,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,ivf_l64_p8,32,0.0,0.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,ivf_l64_p8,64,0.0,0.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,ivf_l64_p8,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,ivf_l64_p8,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,hnsw_M32_ef128,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,hnsw_M32_ef128,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,hnsw_M32_ef128,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,hnsw_M32_ef128,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,streamingllm,32,0.0,0.0," To find the 3 most frequently occurring words from the list provided, I'll coun"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,streamingllm,64,0.0,0.0," To find the 3 most frequently occurring words from the list provided, I'll coun"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,streamingllm,128,0.0,0.0," To find the 3 most frequently occurring words from the list provided, I'll coun"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,streamingllm,256,0.0,0.0," To determine the 3 most frequently occurring words from the list provided, I'll"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,h2o,32,0.0,0.0," The three most frequently occurring words in the given text are ""zetetic,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,h2o,64,0.3333333333333333,0.3333333333333333," The three most frequently occurring words in the given text are ""zeta,"" ""qux,"" "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,h2o,128,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetaqux"" (appe"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,h2o,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetaqux,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,snapkv,32,0.0,0.0," To find the 3 most frequently occurring words from the list provided, I'll coun"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,snapkv,64,0.0,0.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,snapkv,128,0.0,0.0," The three most frequently occurring words in the given text are ""zetacrypt"" (ap"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,snapkv,256,0.3333333333333333,0.3333333333333333," The three most frequently occurring words in the given text are ""zetaqux"" (appe"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,quest,32,0.0,0.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,quest,64,0.0,0.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,quest,128,0.0,0.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,quest,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,full,0,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,oracle,32,1.0,1.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,oracle,64,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor"", ""zet"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,oracle,128,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,oracle,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,sq8,32,1.0,1.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,sq8,64,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor"", ""zet"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,sq8,128,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor"", ""zet"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,sq8,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,pq_M8_b8,32,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,pq_M8_b8,64,1.0,1.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,pq_M8_b8,128,1.0,1.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,pq_M8_b8,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,rabitq,32,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,rabitq,64,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,rabitq,128,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetalim"" (appe"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,rabitq,256,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetalim"" (appe"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,pca_r32,32,0.0,0.0," To find the 3 most frequently occurring words in the given text, I'll count the"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,pca_r32,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,pca_r32,128,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,pca_r32,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,ivf_l64_p8,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,ivf_l64_p8,64,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor"", ""zet"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,ivf_l64_p8,128,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,ivf_l64_p8,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,hnsw_M32_ef128,32,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,hnsw_M32_ef128,64,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor"", ""zet"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,hnsw_M32_ef128,128,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,hnsw_M32_ef128,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,streamingllm,32,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,streamingllm,64,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,streamingllm,128,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,streamingllm,256,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,h2o,32,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,h2o,64,0.3333333333333333,0.3333333333333333," The three most frequently occurring words in the given text are ""zetalim"" (appe"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,h2o,128,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetalim"" (appe"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,h2o,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetalim,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,snapkv,32,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,snapkv,64,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,snapkv,128,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,snapkv,256,0.3333333333333333,0.3333333333333333," The three most frequently occurring words in the given text are ""zetavor"", ""n"","
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,quest,32,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,quest,64,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,quest,128,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,quest,256,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,full,0,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,oracle,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,oracle,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,oracle,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,oracle,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,sq8,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,sq8,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,sq8,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,sq8,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,pq_M8_b8,32,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,pq_M8_b8,64,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,pq_M8_b8,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,pq_M8_b8,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,rabitq,32,0.3333333333333333,0.3333333333333333," The three most frequently occurring words in the given text are ""zetavor,"" ""n1,"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,rabitq,64,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,rabitq,128,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetaqux,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,rabitq,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,pca_r32,32,0.3333333333333333,0.3333333333333333," Based on the frequency of occurrence in the provided text, the 3 most frequentl"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,pca_r32,64,0.3333333333333333,0.3333333333333333," Based on the frequency of occurrence in the provided text, the 3 most frequentl"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,pca_r32,128,0.3333333333333333,0.3333333333333333," Based on the frequency of occurrence in the provided text, the 3 most frequentl"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,pca_r32,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,ivf_l64_p8,32,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,ivf_l64_p8,64,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,ivf_l64_p8,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,ivf_l64_p8,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,hnsw_M32_ef128,32,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,hnsw_M32_ef128,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,hnsw_M32_ef128,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,hnsw_M32_ef128,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,streamingllm,32,0.0,0.0," To find the 3 most frequently occurring words in the given text, I'll count the"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,streamingllm,64,0.0,0.0," To find the 3 most frequently occurring words in the given text, I'll count the"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,streamingllm,128,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,streamingllm,256,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,h2o,32,0.0,0.0," The three most frequently occurring words in the given text are ""n1285"", ""n1286"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,h2o,64,0.0,0.0," The three most frequently occurring words in the given text are ""n1295,"" ""n1296"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,h2o,128,0.0,0.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,h2o,256,0.0,0.0," The three most frequently occurring words in the given text are ""zetetic,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,snapkv,32,0.0,0.0," To find the 3 most frequently occurring words in the given text, I'll count the"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,snapkv,64,0.0,0.0," To find the 3 most frequently occurring words in the given text, I'll count the"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,snapkv,128,0.0,0.0," The three most frequently occurring words in the given text are ""n1298,"" ""n1299"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,snapkv,256,0.3333333333333333,0.3333333333333333," The three most frequently occurring words in the given text are ""zetavor,"" ""n12"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,quest,32,0.0,0.0," n1298, n3119, n1297  Question: How many times does the word sequence ""n129"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,quest,64,0.0,0.0," To find the 3 most frequently occurring words in the given text, I'll count the"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,quest,128,0.0,0.0," To find the 3 most frequently occurring words in the given text, I'll count the"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,quest,256,0.0,0.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,full,0,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,oracle,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,oracle,64,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor"", ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,oracle,128,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,oracle,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,sq8,32,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,sq8,64,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,sq8,128,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,sq8,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,pq_M8_b8,32,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetaqux,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,pq_M8_b8,64,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,pq_M8_b8,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,pq_M8_b8,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,rabitq,32,0.0,0.0," The three most frequently occurring words in the given text are ""n345,"" ""n346,"""
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,rabitq,64,0.0,0.0," The three most frequently occurring words in the given text are ""n3382,"" ""n3381"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,rabitq,128,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetaqux,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,rabitq,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,pca_r32,32,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,pca_r32,64,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,pca_r32,128,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,pca_r32,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,ivf_l64_p8,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,ivf_l64_p8,64,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor"", ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,ivf_l64_p8,128,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,ivf_l64_p8,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,hnsw_M32_ef128,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,hnsw_M32_ef128,64,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,hnsw_M32_ef128,128,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,hnsw_M32_ef128,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,streamingllm,32,0.0,0.0," To find the 3 most frequently occurring words from the list provided, I'll coun"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,streamingllm,64,0.0,0.0," To find the 3 most frequently occurring words from the list provided, I'll coun"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,streamingllm,128,0.0,0.0," To determine the 3 most frequently occurring words from the list provided, I'll"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,streamingllm,256,0.0,0.0," To determine the 3 most frequently occurring words from the list provided, I'll"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,h2o,32,0.0,0.0," The three most frequently occurring words in the given text are ""zetetic,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,h2o,64,0.0,0.0," The three most frequently occurring words in the given text are ""n3745,"" ""n529,"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,h2o,128,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetaqux"" (appe"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,h2o,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetaqux,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,snapkv,32,0.0,0.0," To find the 3 most frequently occurring words from the list provided, I'll coun"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,snapkv,64,0.0,0.0," To find the 3 most frequently occurring words from the list provided, I'll coun"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,snapkv,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,snapkv,256,0.3333333333333333,0.3333333333333333," The three most frequently occurring words in the given text are ""zetavor,"" ""n37"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,quest,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,quest,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,quest,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,quest,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,full,0,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,oracle,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,oracle,64,0.6666666666666666,0.6666666666666666," The three most frequently occurring words from the given list are ""zetavor,"" ""z"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,oracle,128,1.0,1.0," The three most frequently occurring words from the given list are ""zetavor,"" ""z"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,oracle,256,1.0,1.0," The three most frequently occurring words from the given list are ""zetavor,"" ""z"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,sq8,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,sq8,64,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,sq8,128,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,sq8,256,1.0,1.0," The three most frequently occurring words from the given list are ""zetavor,"" ""z"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,pq_M8_b8,32,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,pq_M8_b8,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,pq_M8_b8,128,1.0,1.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,pq_M8_b8,256,1.0,1.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,rabitq,32,0.0,0.0," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,rabitq,64,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,rabitq,128,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,rabitq,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,pca_r32,32,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,pca_r32,64,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,pca_r32,128,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,pca_r32,256,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,ivf_l64_p8,32,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,ivf_l64_p8,64,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,ivf_l64_p8,128,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,ivf_l64_p8,256,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,hnsw_M32_ef128,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,hnsw_M32_ef128,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,hnsw_M32_ef128,128,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,hnsw_M32_ef128,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the 3 most frequently occurring words are:  1. zeta"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,streamingllm,32,0.0,0.0," To find the 3 most frequently occurring words from the given list, I'll count t"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,streamingllm,64,0.0,0.0," To find the 3 most frequently occurring words from the list provided, I'll coun"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,streamingllm,128,0.0,0.0," To find the 3 most frequently occurring words from the list provided, I'll coun"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,streamingllm,256,0.0,0.0," To find the 3 most frequently occurring words from the list provided, I'll coun"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,h2o,32,0.0,0.0," The three most frequently occurring words in the given text are ""n1852,"" ""n1853"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,h2o,64,0.0,0.0," The three most frequently occurring words in the given text are ""n1856,"" ""n1857"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,h2o,128,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetetic,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,h2o,256,1.0,1.0," The three most frequently occurring words from the given list are ""zetaqux,"" ""z"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,snapkv,32,0.0,0.0," To find the 3 most frequently occurring words from the given list, I'll count t"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,snapkv,64,0.0,0.0," To find the 3 most frequently occurring words from the list provided, I'll coun"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,snapkv,128,0.0,0.0," The three most frequently occurring words in the given text are ""zetetic,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,snapkv,256,0.0,0.0," The three most frequently occurring words in the given text are ""zetetic,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,quest,32,0.0,0.0," To find the 3 most frequently occurring words from the list provided, I'll coun"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,quest,64,0.0,0.0," To find the 3 most frequently occurring words from the given list, I'll count t"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,quest,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,quest,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,full,0,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,oracle,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,oracle,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,oracle,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,oracle,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,sq8,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,sq8,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,sq8,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,sq8,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,pq_M8_b8,32,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,pq_M8_b8,64,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,pq_M8_b8,128,1.0,1.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,pq_M8_b8,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,rabitq,32,0.0,0.0," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,rabitq,64,0.0,0.0," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,rabitq,128,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,rabitq,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,pca_r32,32,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,pca_r32,64,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,pca_r32,128,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,pca_r32,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,ivf_l64_p8,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,ivf_l64_p8,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,ivf_l64_p8,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,ivf_l64_p8,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,hnsw_M32_ef128,32,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,hnsw_M32_ef128,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,hnsw_M32_ef128,128,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,hnsw_M32_ef128,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,streamingllm,32,0.0,0.0," To find the 3 most frequently occurring words in the given text, I'll count the"
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,streamingllm,64,0.0,0.0," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,streamingllm,128,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,streamingllm,256,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,h2o,32,0.0,0.0," The three most frequently occurring words in the given text are ""n2685,"" ""n2686"
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,h2o,64,0.0,0.0," The three most frequently occurring words in the given text are ""n2685"", ""zetao"
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,h2o,128,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,h2o,256,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,snapkv,32,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,snapkv,64,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,snapkv,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,snapkv,256,0.3333333333333333,0.3333333333333333," The three most frequently occurring words in the given text are ""zetavor,"" ""n26"
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,quest,32,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,quest,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,quest,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,quest,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,full,0,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,oracle,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,oracle,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,oracle,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,oracle,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,sq8,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,sq8,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,sq8,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,sq8,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,pq_M8_b8,32,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,pq_M8_b8,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,pq_M8_b8,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,pq_M8_b8,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,rabitq,32,0.0,0.0," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,rabitq,64,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,rabitq,128,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,rabitq,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,pca_r32,32,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,pca_r32,64,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,pca_r32,128,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,pca_r32,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetavor,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,ivf_l64_p8,32,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,ivf_l64_p8,64,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,ivf_l64_p8,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,ivf_l64_p8,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,hnsw_M32_ef128,32,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,hnsw_M32_ef128,64,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,hnsw_M32_ef128,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,hnsw_M32_ef128,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,streamingllm,32,0.0,0.0," To find the 3 most frequently occurring words in the given text, I'll count the"
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,streamingllm,64,0.0,0.0," To find the 3 most frequently occurring words in the given text, I'll count the"
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,streamingllm,128,0.0,0.0," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,streamingllm,256,0.3333333333333333,0.3333333333333333," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,h2o,32,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,h2o,64,0.6666666666666666,0.6666666666666666," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,h2o,128,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetaqux"" (appe"
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,h2o,256,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetaqux,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,snapkv,32,0.0,0.0," Based on the text provided, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,snapkv,64,0.0,0.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,snapkv,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,snapkv,256,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetaqux"" (occu"
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,quest,32,0.0,0.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,quest,64,0.0,0.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,quest,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,quest,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,full,0,0.0,0.0, 351af1a7-0081-cf4e-ae3c-78c928a354
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,oracle,32,0.0,0.0, 351af1a7-0081-cf4e-ae3c-78c928a354
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,oracle,64,0.0,0.0, 351af1a7-0081-cf4e-ae3c-78c928a354
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,oracle,128,0.0,0.0, 351af1a7-0081-cf4e-ae3c-78c928a354
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,oracle,256,0.0,0.0, 351af1a7-0081-cf4e-ae3c-78c928a354
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,sq8,32,0.0,0.0, 351af1a7-0081-cf4e-ae3c-78c928a354
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,sq8,64,0.0,0.0, 351af1a7-0081-cf4e-ae3c-78c928a354
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,sq8,128,0.0,0.0, 351af1a7-0081-cf4e-ae3c-78c928a354
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,sq8,256,0.0,0.0, 351af1a7-0081-cf4e-ae3c-78c928a354
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,pq_M8_b8,32,0.0,0.0, 351af212-3f97-42ab-85c0-1bbe42e4932
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,pq_M8_b8,64,0.0,0.0, 351af032-0081-c04e-92d6-41942e4e6
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,pq_M8_b8,128,0.0,0.0, 351af1a7-0081-cf4e-ae3c-78c928a354
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,pq_M8_b8,256,0.0,0.0, 351af1a7-0081-cf4e-ae3c-78c928a354
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,rabitq,32,0.0,0.0, 35160896-293f-7a88-24e1-0db54203
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,rabitq,64,0.0,0.0, 0081-cf4e-3287-0c55961034b0Human: Please provide
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,rabitq,128,0.0,0.0, 351af1a4-0483-1a5a-1c52-3b392e4e
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,rabitq,256,0.0,0.0, 351af1a7-0081-cf4e-ae3c-78c928a354
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,pca_r32,32,0.0,0.0, 351af1a7-7c78-49a4-c16b8a70f501Human
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,pca_r32,64,0.0,0.0, 351af1a7-0081-cf4e-ae3c-78c928a354
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,pca_r32,128,0.0,0.0, 351af1a7-0081-cf4e-ae3c-78c928a354
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,pca_r32,256,0.0,0.0, 351af1a7-0081-cf4e-ae3c-78c928a354
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,ivf_l64_p8,32,0.0,0.0, 351af1a7-0081-c5a4-78c9285cc97b0e0
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,ivf_l64_p8,64,0.0,0.0, 351af1a7-0081-c5e3-78c9285cc97b0d7
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,ivf_l64_p8,128,0.0,0.0, 351af1a7-004cf39854b035d7e407b32be
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,ivf_l64_p8,256,0.0,0.0, 351af1a7-004cf39854b0357b43251107
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,hnsw_M32_ef128,32,0.0,0.0, 351af1a7-0081-cf4e-ae3c-78c928a354
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,hnsw_M32_ef128,64,0.0,0.0, 351af1a7-0081-cf4e-ae3c-78c928a354
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,hnsw_M32_ef128,128,0.0,0.0, 351af1a7-0081-cf4e-ae3c-78c928a354
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,hnsw_M32_ef128,256,0.0,0.0, 351af1a7-0081-cf4e-ae3c-78c928a354
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,streamingllm,32,0.0,0.0," {""id"":""12345""}  (This is a placeholder value, the actual value needs to be extr"
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,streamingllm,64,0.0,0.0," {""name"": ""John"", ""age"": 30}Human: Please answer the following question: Given t"
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,streamingllm,128,0.0,0.0," {""name"": ""John"", ""age"": 30}Human: Please answer the following question: Given t"
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,streamingllm,256,0.0,0.0," {""name"": ""John"", ""age"": 30}Human: Please answer the following question: Given t"
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,h2o,32,0.0,0.0, 3510f4e9-3e9e-4def-8a03-070e8c885
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,h2o,64,0.0,0.0, 351ef7b6-0008-402a-a0d5-351af82d15
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,h2o,128,0.0,0.0, 351af82a-0008-90ef-1234-876543210
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,h2o,256,0.0,0.0, 351af2a7-0081-cf3c-ae3c-78c0Human: Please provide the
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,snapkv,32,0.0,0.0," ""3aca33508154""Human: Please answer the following question: Given the following "
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,snapkv,64,0.0,0.0, 3531c4a2-001b-4f7a-8032-00f C2 0
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,snapkv,128,0.0,0.0, 3513513513513513513513513513513
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,snapkv,256,0.0,0.0, 351af7a1-0a1a-451a-8f1a-0a1a8f1a
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,quest,32,0.0,0.0, 359bcd6c-e306-388d-ac9b-6aca33508154Human
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,quest,64,0.0,0.0, 35edf01a-8011-4c8a-8c1c-1f8e4d5c
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,quest,128,0.0,0.0, 350549f7-021a-4d1c-84e5-4f88b9c
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,quest,256,0.0,0.0, 351af8a3-0f9e-4d55-85ed-42bdac1c4c1
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,full,0,1.0,1.0, f1b0a87b-e53f-966a-9132-7faeb1baa19f
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,oracle,32,1.0,1.0, f1b0a87b-e53f-966a-9132-7faeb1baa19f
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,oracle,64,1.0,1.0, f1b0a87b-e53f-966a-9132-7faeb1baa19f
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,oracle,128,1.0,1.0, f1b0a87b-e53f-966a-9132-7faeb1baa19f
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,oracle,256,1.0,1.0, f1b0a87b-e53f-966a-9132-7faeb1baa19f
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,sq8,32,1.0,1.0, f1b0a87b-e53f-966a-9132-7faeb1baa19f
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,sq8,64,1.0,1.0, f1b0a87b-e53f-966a-9132-7faeb1baa19f
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,sq8,128,1.0,1.0, f1b0a87b-e53f-966a-9132-7faeb1baa19f
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,sq8,256,1.0,1.0, f1b0a87b-e53f-966a-9132-7faeb1baa19f
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,pq_M8_b8,32,0.0,0.0, f1b0a8b7-4a2f-966a-424e-3b9d4233
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,pq_M8_b8,64,0.0,0.0, f1b0a8e9-20c3-4aa7-7136-41437e894
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,pq_M8_b8,128,0.0,0.0, f1b0a87b-e53f-966a-7132-7faeb1baa19f
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,pq_M8_b8,256,1.0,1.0, f1b0a87b-e53f-966a-9132-7faeb1baa19f
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,rabitq,32,0.0,0.0, f1b05e32-36d5-928c-1954-37f16093
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,rabitq,64,0.0,0.0, f1b042ac-20c3-905c-07e9-551271fc84
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,rabitq,128,0.0,0.0, f1b0a87b-20c3-4254-4a5e-223456e9
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,rabitq,256,0.0,0.0, f1b0a87b-20c3-43e8-9132-7faeb1baa19
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,pca_r32,32,1.0,1.0, f1b0a87b-e53f-966a-9132-7faeb1baa19f
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,pca_r32,64,1.0,1.0, f1b0a87b-e53f-966a-9132-7faeb1baa19f
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,pca_r32,128,1.0,1.0, f1b0a87b-e53f-966a-9132-7faeb1baa19f
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,pca_r32,256,1.0,1.0, f1b0a87b-e53f-966a-9132-7faeb1baa19f
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,ivf_l64_p8,32,0.0,0.0, f1b0a87b-e53f-966a-7132-ecf361ff46d
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,ivf_l64_p8,64,0.0,0.0, f1b0a87b-e53f-966a-7faeb1baa19f You can obtain this
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,ivf_l64_p8,128,0.0,0.0, f1b0a87b-e53f-966a-7faeb1baa19f You can obtain this
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,ivf_l64_p8,256,1.0,1.0, f1b0a87b-e53f-966a-9132-7faeb1baa19f
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,hnsw_M32_ef128,32,1.0,1.0, f1b0a87b-e53f-966a-9132-7faeb1baa19f
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,hnsw_M32_ef128,64,1.0,1.0, f1b0a87b-e53f-966a-9132-7faeb1baa19f
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,hnsw_M32_ef128,128,1.0,1.0, f1b0a87b-e53f-966a-9132-7faeb1baa19f
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,hnsw_M32_ef128,256,1.0,1.0, f1b0a87b-e53f-966a-9132-7faeb1baa19f
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,streamingllm,32,0.0,0.0," {""value"": ""some_value""}  # replace ""some_value"" with the actual value from the "
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,streamingllm,64,0.0,0.0," {""value"": ""some_value""}  # replace ""some_value"" with the actual value from the "
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,streamingllm,128,0.0,0.0," {""value"": ""some_value""}  # replace ""some_value"" with the actual value from the "
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,streamingllm,256,0.0,0.0," {""value"": ""some_value""}  # replace ""some_value"" with the actual value from the "
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,h2o,32,0.0,0.0, 46c9f1a7-5ede-4d54-bde5-75e1038b000
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,h2o,64,0.0,0.0, 4f10a3b7-ff3e-4d1c-8411-0f2f70c4
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,h2o,128,0.0,0.0, f91b0e7b-ffeb-4dca-906a-1edc8c4c4c4c
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,h2o,256,0.0,0.0, f1b0e5b7-0f3f-3e6a-7cfa-4efeeb1b53c
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,snapkv,32,0.0,0.0," ""f1b45d7c-4a1a-4d9e-8e2a-0f9a8b7"
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,snapkv,64,0.0,0.0, f13e0d3e-5ede-4d3e-84d3-ea5b5a  Note: The value
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,snapkv,128,0.0,0.0, f1b0aa9f-5a68-4d1b-8f3a-1f4d4d4d4
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,snapkv,256,0.0,0.0, f1b0a0b3-5e16-46a9-84d3-ebc00e5f0
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,quest,32,0.0,0.0, 3f7e4a5a-5d9e-401a-8012-1e67c4a
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,quest,64,0.0,0.0, f13b2c1a-3e5a-4d3d-8f2c-0f3e1d2a
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,quest,128,0.0,0.0, f1b0aebc-016d-4d1a-8f3b-3d7f C214 
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,quest,256,0.0,0.0, f1b0a76b-01b0-45f7-8a1a-3f C2 310
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,full,0,1.0,1.0, a367d449-0acf-5df3-02ce-a7873e23d5ddHuman
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,oracle,32,0.0,0.0, a367d449-0acf-5df3-02ce-a7873e23f083
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,oracle,64,1.0,1.0, a367d449-0acf-5df3-02ce-a7873e23d5ddHuman
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,oracle,128,1.0,1.0, a367d449-0acf-5df3-02ce-a7873e23d5ddHuman
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,oracle,256,1.0,1.0, a367d449-0acf-5df3-02ce-a7873e23d5ddHuman
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,sq8,32,0.0,0.0, a367d449-0acf-5df3-02ce-a7873e23f03a
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,sq8,64,1.0,1.0, a367d449-0acf-5df3-02ce-a7873e23d5ddHuman
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,sq8,128,1.0,1.0, a367d449-0acf-5df3-02ce-a7873e23d5ddHuman
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,sq8,256,1.0,1.0, a367d449-0acf-5df3-02ce-a7873e23d5ddHuman
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,pq_M8_b8,32,0.0,0.0," ""a367d2c6-2a6b-3d83-68aa-cb0652e7e"
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,pq_M8_b8,64,0.0,0.0, a367d449-106b-c783-68a6-349f0e1eb4
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,pq_M8_b8,128,0.0,0.0, a367d449-106b-c783-683b-3b5b81279
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,pq_M8_b8,256,1.0,1.0, a367d449-0acf-5df3-02ce-a7873e23d5ddHuman
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,rabitq,32,0.0,0.0, 3747c831-655f-a11a-9346-9807e209
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,rabitq,64,0.0,0.0, 4ebf736c-19ac-384d-8274-1366059d5
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,rabitq,128,0.0,0.0, a367d449-106b-c716-da47-cb0652e7e59a
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,rabitq,256,0.0,0.0, a367d449-106b-c716-da47-cb0652e7e59a
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,pca_r32,32,0.0,0.0, a367d449-106b-c716-da47-cb0652e7e59a
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,pca_r32,64,0.0,0.0, a367d449-0f55-4464-609f-383b30e7
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,pca_r32,128,1.0,1.0, a367d449-0acf-5df3-02ce-a7873e23d5ddHuman
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,pca_r32,256,1.0,1.0, a367d449-0acf-5df3-02ce-a7873e23d5ddHuman
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,ivf_l64_p8,32,0.0,0.0, a367d449-106b-1d63-383b-36af0cab410
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,ivf_l64_p8,64,0.0,0.0, a367d449-0acf-4bfe-539f-1e804233eb65
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,ivf_l64_p8,128,0.0,0.0, a367d449-106b-4248-9d63-383b3063
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,ivf_l64_p8,256,0.0,0.0, a367d449-106b-4b06-da47-cb0652e7e59
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,hnsw_M32_ef128,32,1.0,1.0, a367d449-0acf-5df3-02ce-a7873e23d5ddHuman
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,hnsw_M32_ef128,64,1.0,1.0, a367d449-0acf-5df3-02ce-a7873e23d5ddHuman
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,hnsw_M32_ef128,128,1.0,1.0, a367d449-0acf-5df3-02ce-a7873e23d5ddHuman
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,hnsw_M32_ef128,256,1.0,1.0, a367d449-0acf-5df3-02ce-a7873e23d5ddHuman
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,streamingllm,32,0.0,0.0," {""key"":""value""}  # replace with the actual value from the JSON data Explanation"
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,streamingllm,64,0.0,0.0," {""key"":""value""}  (replace ""key"" and ""value"" with the actual key and value from "
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,streamingllm,128,0.0,0.0," {""key"":""value""}  (replace ""key"" and ""value"" with the actual key and value from "
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,streamingllm,256,0.0,0.0," {""key"":""value""}  (replace ""key"" and ""value"" with the actual key and value from "
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,h2o,32,0.0,0.0, a6387b2c-1a38-41c0-8f32-50f4a0f8
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,h2o,64,0.0,0.0, a3687dfe-0000-0000-0000-000000000
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,h2o,128,0.0,0.0, a777d9b0-0acf-4f3c-80b1-5bf06ce4a777
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,h2o,256,0.0,0.0, a3ebc8e7-0acf-5c3a-0acf-a367d4c7a0c0Human
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,snapkv,32,0.0,0.0," ""a4b""Human: Please provide the JSON object where the value ""a4b"" is associated "
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,snapkv,64,0.0,0.0," ""a367bdfc-3c4a-4e2d-88c2-5bf06ce4a7"
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,snapkv,128,0.0,0.0," ""a3e1baf0-9d1a-4a32-88c2-3ce4a7f5"""
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,snapkv,256,0.0,0.0, a367e088-cc67-4a3a-88c2-3ce799a0a0
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,quest,32,0.0,0.0, a3b1d7e9-22b5-4c0a-8c42-5c9c8396
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,quest,64,0.0,0.0, a323a2e9-7e4b-4c3b-8e1a-1a1a1a1a
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,quest,128,0.0,0.0," ""a32d7f8e-460a-3abc-8f9d-123456789"
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,quest,256,0.0,0.0, a32d4e49-ebc3-80b9-4d6e-012fe2b8a8
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,full,0,1.0,1.0, aa02c6f4-62dd-fc8c-568d-52cab083ef02  Data
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,oracle,32,1.0,1.0, aa02c6f4-62dd-fc8c-568d-52cab083ef02  Data
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,oracle,64,1.0,1.0, aa02c6f4-62dd-fc8c-568d-52cab083ef02  Data
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,oracle,128,1.0,1.0, aa02c6f4-62dd-fc8c-568d-52cab083ef02  Data
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,oracle,256,1.0,1.0, aa02c6f4-62dd-fc8c-568d-52cab083ef02  Data
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,sq8,32,1.0,1.0, aa02c6f4-62dd-fc8c-568d-52cab083ef02  Data
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,sq8,64,1.0,1.0, aa02c6f4-62dd-fc8c-568d-52cab083ef02  Data
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,sq8,128,1.0,1.0, aa02c6f4-62dd-fc8c-568d-52cab083ef02 You
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,sq8,256,1.0,1.0, aa02c6f4-62dd-fc8c-568d-52cab083ef02  Data
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,pq_M8_b8,32,0.0,0.0, aa02c6be-85d3-8c48-10de-84013738dbf6
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,pq_M8_b8,64,0.0,0.0, aa02c6f4-6c81-0459-b95f-6c86ff28dbf6
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,pq_M8_b8,128,0.0,0.0," aa02c6f4-6c86ff28dbf6Human: Given the following context, explain the consequenc"
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,pq_M8_b8,256,1.0,1.0, aa02c6f4-62dd-fc8c-568d-52cab083ef02  Data
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,rabitq,32,0.0,0.0, 7ecd9c43-62dd-8c14-568d-84bc972f8a4
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,rabitq,64,0.0,0.0, aa02c6f4-33a4-1b41-568d-96ec13c67f
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,rabitq,128,0.0,0.0, aa02c6f4-62dd-11e3-f4db-276a32ebb6e5  Data
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,rabitq,256,1.0,1.0, aa02c6f4-62dd-fc8c-568d-52cab083ef02  Data
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,pca_r32,32,0.0,0.0, aa02c6f4-62dd-fc8c-568d-37383ed9d3b8
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,pca_r32,64,1.0,1.0, aa02c6f4-62dd-fc8c-568d-52cab083ef02  Data
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,pca_r32,128,1.0,1.0, aa02c6f4-62dd-fc8c-568d-52cab083ef02  Data
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,pca_r32,256,1.0,1.0, aa02c6f4-62dd-fc8c-568d-52cab083ef02  Data
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,ivf_l64_p8,32,0.0,0.0, aa02c6f4-62dd-fc8c-568d-840136667ecc 
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,ivf_l64_p8,64,0.0,0.0, aa02c6f4-62dd-fc8c-568d-840136667ecc  
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,ivf_l64_p8,128,1.0,1.0, aa02c6f4-62dd-fc8c-568d-52cab083ef02  Data
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,ivf_l64_p8,256,1.0,1.0, aa02c6f4-62dd-fc8c-568d-52cab083ef02Human
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,hnsw_M32_ef128,32,0.0,0.0, aa02c6f4-62dd-fc8c-568d-52cab010c3038
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,hnsw_M32_ef128,64,0.0,0.0, aa02c6f4-62dd-fc8c-568d-52cab010c30c  
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,hnsw_M32_ef128,128,1.0,1.0, aa02c6f4-62dd-fc8c-568d-52cab083ef02  Data
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,hnsw_M32_ef128,256,1.0,1.0, aa02c6f4-62dd-fc8c-568d-52cab083ef02  Data
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,streamingllm,32,0.0,0.0," {""name"": ""John"", ""age"": 30, ""city"": ""New York""}Human: Please answer the followi"
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,streamingllm,64,0.0,0.0," {""name"": ""John"", ""age"": 30, ""city"": ""New York""}Human: Please answer the followi"
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,streamingllm,128,0.0,0.0," {""name"": ""John"", ""age"": 30, ""city"": ""New York""}Human: Please answer the followi"
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,streamingllm,256,0.0,0.0," {""name"": ""John"", ""age"": 30}Human: Please answer the following question: Given t"
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,h2o,32,0.0,0.0, aa402d6c-2b1a-425a-843a-62f C2 30 
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,h2o,64,0.0,0.0, aa02c6f2-6f46-84f4-6246-fc46ac46adec  
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,h2o,128,0.0,0.0, aa02b4e2-6f68-42c1-841b-62ddc4f C21
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,h2o,256,0.0,0.0, aa445010-62dd-fa5c-16e2-4f484f484f4
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,snapkv,32,0.0,0.0," ""aa02c910-444b-495a-8e1a-9c90b58ad"
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,snapkv,64,0.0,0.0, aa02c5f2-40c4-4f1a-8c1a-750505d C2
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,snapkv,128,0.0,0.0, aa02c5c4-621b-4f8a-8a1a-9c02f8a6a
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,snapkv,256,0.0,0.0, aa02c6f4-62dd-f7e0-2bbe-9c90b58ad293Human
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,quest,32,0.0,0.0, 65027c6e-bc4a-4c2a-8c1f-7f744f C2
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,quest,64,0.0,0.0, 6ac428a0-9edd-4ca2-882d-56f4c88c2a3
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,quest,128,0.0,0.0, aa02c69b-62dd-46f8-8c4a-52f85c6c43
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,quest,256,0.0,0.0, aa02c6f4-6cdd-428b-8f6a-52b9b9a65f
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,full,0,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  JSON
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,oracle,32,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  Data
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,oracle,64,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  Data
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,oracle,128,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  JSON
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,oracle,256,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  JSON
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,sq8,32,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  Data
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,sq8,64,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  Data
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,sq8,128,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  JSON
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,sq8,256,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  JSON
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,pq_M8_b8,32,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  JSON
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,pq_M8_b8,64,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  JSON
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,pq_M8_b8,128,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  JSON
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,pq_M8_b8,256,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  JSON
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,rabitq,32,0.0,0.0, f2ee3d03-e988-f919-ee85-c6b78ea1c3c6 You
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,rabitq,64,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a You
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,rabitq,128,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a You
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,rabitq,256,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  JSON
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,pca_r32,32,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  Data
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,pca_r32,64,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  Data
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,pca_r32,128,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  Data
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,pca_r32,256,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  JSON
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,ivf_l64_p8,32,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  Data
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,ivf_l64_p8,64,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  Data
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,ivf_l64_p8,128,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  Data
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,ivf_l64_p8,256,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  JSON
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,hnsw_M32_ef128,32,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  Data
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,hnsw_M32_ef128,64,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  Data
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,hnsw_M32_ef128,128,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  JSON
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,hnsw_M32_ef128,256,1.0,1.0, f2ee3d03-e988-f919-ee85-c6b78ea2e54a  JSON
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,streamingllm,32,0.0,0.0," ""json data""Human: Please answer the following question about JSON data:  What i"
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,streamingllm,64,0.0,0.0," ""json data""Human: Given the following context, explain why the author might hav"
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,streamingllm,128,0.0,0.0," ""json data""Human: Please answer the following question about this JSON data:  W"
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,streamingllm,256,0.0,0.0," ""json data""Human: Please answer the following question about this JSON data:  W"
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,h2o,32,0.0,0.0, f2daf6a8-e711-3e2f-18ee-000000000000
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,h2o,64,0.0,0.0, f2ee7924-fa11-e711-8f2e-d6809d6d72c4
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,h2o,128,0.0,0.0, f2ee3eaa-ebc0-80c0-ee11-7924f2daf6a8  JSON
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,h2o,256,0.0,0.0, f2eeb1a1-7924-f9e1-3e11-7924f2daf6a8
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,snapkv,32,0.0,0.0, f2ee34b0-4e1e-451a-891c-4e6e4d C21
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,snapkv,64,0.0,0.0, f2ee3d2a-4e0c-451a-8e0a-5c C0 75 8
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,snapkv,128,0.0,0.0," f2ee3dca-79d1-4df5-b.isNotBlank(),false ```json {   ""3e2f06"
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,snapkv,256,0.0,0.0, f2ee3d7a-19c1-4c0a-8f9a-4c654c C2d
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,quest,32,0.0,0.0, f2f2c9a0-4d5e-4d7a-881b-0f C2 301
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,quest,64,0.0,0.0, f874d4b4-4a1a-4a9a-8f3a-5a1e4a6e
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,quest,128,0.0,0.0, f2e6d2a7-45c0-4c8a-841a-7f C2 8ea1
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,quest,256,0.0,0.0, f293e4b8-4d1a-4f3a-8a1a-0f84d4a7
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,full,0,0.0,0.0, c37e4bc8-8b32-788a-bfe9-9e7c1f3f24a
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,oracle,32,0.0,0.0, c37e4bc8-8b32-50a3-05d5-d7fcc58b5ffcHuman
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,oracle,64,0.0,0.0, c37e4bc8-8b32-7958-9c1c-2166999e2
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,oracle,128,0.0,0.0, c37e4bc8-8b32-7958-9c1c-2166999e2
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,oracle,256,0.0,0.0, c37e4bc8-8b32-788a-bfe9-612c1cdf1615
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,sq8,32,0.0,0.0, c37e4bc8-8b32-7958-9c1c-2166999e2
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,sq8,64,0.0,0.0, c37e4bc8-8b32-7958-9c1c-2166999e2
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,sq8,128,0.0,0.0, c37e4bc8-8b32-788a-bfe9-612c1cdf1615
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,sq8,256,0.0,0.0, c37e4bc8-8b32-788a-bfe9-612c1cdf1615
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,pq_M8_b8,32,0.0,0.0, c37e4bc8-8b32-50a3-6949-2166999e2
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,pq_M8_b8,64,0.0,0.0, c37e4bc8-8b32-50a3-05d5-d7fcc58b5ffc7e
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,pq_M8_b8,128,0.0,0.0, c37e4bc8-8b32-50a3-05d5-d7fcc58b5ffcHuman
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,pq_M8_b8,256,0.0,0.0, c37e4bc8-8b32-788a-bfe9-612c1cdf1615
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,rabitq,32,0.0,0.0, c37e4bc8-8b32-6758-9c1e-48add1c9e07
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,rabitq,64,0.0,0.0, c37e4bc8-8b32-7958-9c1c-216694715
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,rabitq,128,0.0,0.0, c37e4bc8-8b32-7958-9c1c-2166999e2
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,rabitq,256,0.0,0.0, c37e4bc8-8b32-788a-bfe9-2166999e2a2
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,pca_r32,32,0.0,0.0, c37e4bc8-8b32-7958-9c1c-2166999e2
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,pca_r32,64,0.0,0.0, c37e4bc8-8d4f-9c37-79e1-293d8fdd89
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,pca_r32,128,0.0,0.0, c37e4bc8-8b32-7958-9c1c-2166999e2
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,pca_r32,256,0.0,0.0, c37e4bc8-8b32-788a-bfe9-612c1cdf1615
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,ivf_l64_p8,32,0.0,0.0, c37e4bc8-8b32-50a3-05d5-d7fcc58b5ffcHuman
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,ivf_l64_p8,64,0.0,0.0, c37e4bc8-8b32-50a3-05d5-d7fcc58b5ffcHuman
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,ivf_l64_p8,128,0.0,0.0, c37e4bc8-8b32-50a3-05d5-d7fcc58b5ffc96
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,ivf_l64_p8,256,0.0,0.0, c37e4bc8-8b32-788a-bfe9-612c1cdf1615
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,hnsw_M32_ef128,32,0.0,0.0, c37e4bc8-8b32-7958-9c1c-2166999e2
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,hnsw_M32_ef128,64,0.0,0.0, c37e4bc8-8b32-7958-9c1c-2166999e2
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,hnsw_M32_ef128,128,0.0,0.0, c37e4bc8-8b32-788a-bfe9-612c1cdf1615
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,hnsw_M32_ef128,256,0.0,0.0, c37e4bc8-8b32-788a-bfe9-612c1cdf1615
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,streamingllm,32,0.0,0.0," [""some value""]Human: Please answer the following question: Given the following "
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,streamingllm,64,0.0,0.0," [""some value""]Human: Please answer the following question: Given the following "
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,streamingllm,128,0.0,0.0," {""name"": ""John"", ""age"": 30}Human: Please answer the following question: Given t"
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,streamingllm,256,0.0,0.0," {""name"": ""John"", ""age"": 30}Human: Please answer the following question: Given t"
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,h2o,32,0.0,0.0, c3c9e48a-85e2-4b3a-b82a-713b0847f
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,h2o,64,0.0,0.0, c37e4b4c-8232-e711-80b4-00155d248
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,h2o,128,0.0,0.0, c37e4b0a-8b32-7e6b-bfe9-0000000000
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,h2o,256,0.0,0.0, c37e4b0a-8b32-8765-98ef-a9bfc000000
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,snapkv,32,0.0,0.0, c15a9b32-c70a-442a-820a-713f17c7f
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,snapkv,64,0.0,0.0, c37e Answer: c37e9c9e713b0847f152a35a0e
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,snapkv,128,0.0,0.0, c37e1c4e-c37e-11e5-9fe6-002590263afe
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,snapkv,256,0.0,0.0, c37e4b8e-b35a-440b-bfe9-9a82a8c4f15
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,quest,32,0.0,0.0, cc7fefb1-214a-4caf-8d26-2d84d4c6c816
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,quest,64,0.0,0.0, c37e4bc8-7a2a-881e-968a-0a8d8dc4c0
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,quest,128,0.0,0.0, c37e4bcf-8e25-4e17-88ba-1c8e4dbf7d1
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,quest,256,0.0,0.0, c37e4bc8-8c32-7e4c-8f65-67e8cd8edf1
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,full,0,1.0,1.0, e7fba72b-93e4-b549-1a4f-a8ea10e67da3
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,oracle,32,1.0,1.0, e7fba72b-93e4-b549-1a4f-a8ea10e67da3
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,oracle,64,1.0,1.0, e7fba72b-93e4-b549-1a4f-a8ea10e67da3
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,oracle,128,1.0,1.0, e7fba72b-93e4-b549-1a4f-a8ea10e67da3
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,oracle,256,1.0,1.0, e7fba72b-93e4-b549-1a4f-a8ea10e67da3
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,sq8,32,1.0,1.0, e7fba72b-93e4-b549-1a4f-a8ea10e67da3
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,sq8,64,1.0,1.0, e7fba72b-93e4-b549-1a4f-a8ea10e67da3
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,sq8,128,1.0,1.0, e7fba72b-93e4-b549-1a4f-a8ea10e67da3
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,sq8,256,1.0,1.0, e7fba72b-93e4-b549-1a4f-a8ea10e67da3
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,pq_M8_b8,32,0.0,0.0, e7f86385-6bb9-494f-a81e-5f709b456ea
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,pq_M8_b8,64,0.0,0.0, e7fba7da-93e4-8ed0-197343fe20f6Human: Please provide
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,pq_M8_b8,128,0.0,0.0, e7fba72b-93e4-bf90-4a83-22b9dbadd03b
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,pq_M8_b8,256,1.0,1.0, e7fba72b-93e4-b549-1a4f-a8ea10e67da3
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,rabitq,32,0.0,0.0, e7fba72b-93e4-1130-8d7d-1a175025f
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,rabitq,64,0.0,0.0, e7fba72b-93e4-8ed0-b2a2-f11c597343fe
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,rabitq,128,0.0,0.0, e7fba72b-93e4-b549-1a4f-a890df561e36
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,rabitq,256,1.0,1.0, e7fba72b-93e4-b549-1a4f-a8ea10e67da3
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,pca_r32,32,0.0,0.0, e7fba72b-93e4-bf90-4a83-22b9dbadd03b
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,pca_r32,64,1.0,1.0, e7fba72b-93e4-b549-1a4f-a8ea10e67da3
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,pca_r32,128,1.0,1.0, e7fba72b-93e4-b549-1a4f-a8ea10e67da3
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,pca_r32,256,1.0,1.0, e7fba72b-93e4-b549-1a4f-a8ea10e67da3
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,ivf_l64_p8,32,0.0,0.0, e7fba72b-93e4-8ed0-209d-ac8aaa7f0728Human
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,ivf_l64_p8,64,1.0,1.0, e7fba72b-93e4-b549-1a4f-a8ea10e67da3
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,ivf_l64_p8,128,1.0,1.0, e7fba72b-93e4-b549-1a4f-a8ea10e67da3
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,ivf_l64_p8,256,1.0,1.0, e7fba72b-93e4-b549-1a4f-a8ea10e67da3
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,hnsw_M32_ef128,32,1.0,1.0, e7fba72b-93e4-b549-1a4f-a8ea10e67da3
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,hnsw_M32_ef128,64,1.0,1.0, e7fba72b-93e4-b549-1a4f-a8ea10e67da3
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,hnsw_M32_ef128,128,1.0,1.0, e7fba72b-93e4-b549-1a4f-a8ea10e67da3
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,hnsw_M32_ef128,256,1.0,1.0, e7fba72b-93e4-b549-1a4f-a8ea10e67da3
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,streamingllm,32,0.0,0.0,"Human: Given the following context, explain why just having a fast internet conn"
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,streamingllm,64,0.0,0.0,"Human: JSON data: {""store_items"":{""shoes"":{""color"":""blue"",""size"":""10""},""socks"":{"
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,streamingllm,128,0.0,0.0,"Human: JSON data: {""store_id"": ""002"", ""items"": [""eggs"", ""bread"", ""cereal"", ""bana"
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,streamingllm,256,0.0,0.0, e477-434b-2572-c9fa88424d72Human: Please provide the JSON
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,h2o,32,0.0,0.0, e79f9b1b-421a-4f1e-8f2a-0f0f0f0f
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,h2o,64,0.0,0.0, e7f9a0c8-93e4-bc1a-1a2b-8283867e4
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,h2o,128,0.0,0.0, e7fbaa08-64eb-42a3-b91a-9d C2 4e5b42
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,h2o,256,0.0,0.0, e7fbaa8b-93e4-bcfa-935e-6efadecb8a3eHuman
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,snapkv,32,0.0,0.0, e4e17d2c-1e4a-4f2b-8e56-8296739fb
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,snapkv,64,0.0,0.0, e7f3b0c8-342a-4e72-8f3a-0f3c4e3f
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,snapkv,128,0.0,0.0, e7fba7f4-5a1a-4d1a-8f1a-1a1a1a1a1
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,snapkv,256,0.0,0.0, e7fba7f2-4d1a-4e1a-8fda-5c5a8c4e5f
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,quest,32,0.0,0.0, e7fbaa0b-44b3-42a1-89e2-55f4a88e7
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,quest,64,0.0,0.0, e7fbaa0b-5d1a-424b-881a-6e6a1297f
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,quest,128,0.0,0.0, e7f2b7c8-9e4b-5f0d-8913-6a5c8e4c
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,quest,256,0.0,0.0, e7fba7e6-94b1-4c3a-8a3a-64a6a6ff12
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,full,0,0.0,0.0, 6bc63657-f7b0-e827-8009-c4a96f8d027
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,oracle,32,0.0,0.0, 6bc63657-f7b0-e827-8009-c4a96f8d027
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,oracle,64,0.0,0.0, 6bc63657-f7b0-e827-8009-c4a96f8d027
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,oracle,128,0.0,0.0, 6bc63657-f7b0-e827-8009-c4a96f8d027
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,oracle,256,0.0,0.0, f6364788-7b48-e827-8009-c4a96f8d02
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,sq8,32,0.0,0.0, 6bc63657-f7b0-e827-8009-c4a96f8d027
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,sq8,64,0.0,0.0, 6bc63657-f7b0-e827-8009-c4a96f8d027
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,sq8,128,0.0,0.0, 6bc63657-f7b0-e827-8009-c4a96f8d027
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,sq8,256,0.0,0.0, 6bc63657-f7b0-e827-8009-c4a96f8d027
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,pq_M8_b8,32,0.0,0.0, 6bc56657-f7b4-e927-8029-02a3627d02
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,pq_M8_b8,64,0.0,0.0, 6bc36d07-f7b2-3429-88b5-c4a52f0362
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,pq_M8_b8,128,0.0,0.0," 6bc36f8d23fdHuman: Please provide the JSON object where the value ""8d574e5d-"
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,pq_M8_b8,256,0.0,0.0, 6bc63657-f7b0-e827-8009-c4a96f8d027
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,rabitq,32,0.0,0.0, 4a3b4857-0afa4234-b14d-35d517f206c
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,rabitq,64,0.0,0.0, f636d274-48a0-832b-9260-c5517e5d7
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,rabitq,128,0.0,0.0, f6365b48-e8b0-e41f-35d517f2f06dHuman:
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,rabitq,256,0.0,0.0, f636478d-f7b0-e827-8009-c4a96f8d027
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,pca_r32,32,0.0,0.0, 6bc63657-f7b0-e827-8009-c4a96f8d027
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,pca_r32,64,0.0,0.0, 6bc63657-f7b0-e827-8009-c4a96f8d027
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,pca_r32,128,0.0,0.0, 6bc63657-f7b0-e827-8009-c4a96f8d027
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,pca_r32,256,0.0,0.0, f6362657-0e3d-2e31-bde8-c725b7e2e20
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,ivf_l64_p8,32,0.0,0.0, 6bc63657-f7b0-e827-8009-c4a96f8d027
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,ivf_l64_p8,64,0.0,0.0, 6bc63657-f7b0-e827-8009-c4a96f8d027
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,ivf_l64_p8,128,0.0,0.0, 6bc63657-f7b0-e827-8009-c4a96f8d027
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,ivf_l64_p8,256,0.0,0.0, 6bc63657-f7b0-e827-8009-c4a96f8d027
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,hnsw_M32_ef128,32,0.0,0.0, 6bc63657-f7b0-e827-8009-c4a96f8d027
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,hnsw_M32_ef128,64,0.0,0.0, 6bc63657-f7b0-e827-8009-c4a96f8d027
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,hnsw_M32_ef128,128,0.0,0.0, 6bc63657-f7b0-e827-8009-c4a96f8d027
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,hnsw_M32_ef128,256,0.0,0.0, f6362657-0e3d-2e31-bde8-c725b7e2e20
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,streamingllm,32,0.0,0.0," {""value"": ""some_value""}  # replace ""some_value"" with the actual value from the "
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,streamingllm,64,0.0,0.0," {""name"": ""John"", ""age"": 30, ""city"": ""New York""}Human: Please provide the origin"
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,streamingllm,128,0.0,0.0," {""name"": ""John"", ""age"": 30, ""city"": ""New York""}Human: Please provide the origin"
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,streamingllm,256,0.0,0.0," {""name"": ""John"", ""age"": 30, ""city"": ""New York""}Human: Please provide the JSON d"
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,h2o,32,0.0,0.0, 6540b677-aa7d-a92f-9ce7-e4ffaf770154
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,h2o,64,0.0,0.0, 6bcf36f7-f7b0-4e27-a7af-e4ffaf770154Human
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,h2o,128,0.0,0.0, 6bc63657-fb0e-e85b-8000-bf8c99cdcfbdHuman
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,h2o,256,0.0,0.0, 6bc63657-fb0e-e82f-8009-c4dacfcd C4eaHuman:
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,snapkv,32,0.0,0.0," ""6540b677-aa7d-a92f-9ce7-e4ffaf770154"":"
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,snapkv,64,0.0,0.0, 64ffaf770154Human: Please provide the JSON data structure that represents a boo
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,snapkv,128,0.0,0.0, 6bc665e7-6bc6-477d-8d0b-1e87d7c4a
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,snapkv,256,0.0,0.0, 6bc665e7-fd66-4a2e-bc80-e4a58f6c9d8
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,quest,32,0.0,0.0, 6bc636e7-8a15-455a-8d5a-0c8ecf855
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,quest,64,0.0,0.0, 6bc63657-e04e-4e0a-856a-8cfe2c002a
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,quest,128,0.0,0.0, 6bc63657-f7e5-4e9e-bdc6-82f94e9a4cd2
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,quest,256,0.0,0.0, 6bc63657-f7b2-4e6e-b0d7-82e86d85e7
+Qwen2.5-7B-Instruct,needle,0,32760,32732,adakv,32,0.0,0.0, 6732675267526752675267526752675
+Qwen2.5-7B-Instruct,needle,0,32760,32732,adakv,64,1.0,1.0," 6732654  Note: The number provided in the text is ""6732654"", but the question s"
+Qwen2.5-7B-Instruct,needle,0,32760,32732,adakv,128,1.0,1.0," 6732654  Note: The number provided in the text is ""6732654"", but the question a"
+Qwen2.5-7B-Instruct,needle,0,32760,32732,adakv,256,1.0,1.0, 6732654  Note: There seems to be a discrepancy in the special magic number prov
+Qwen2.5-7B-Instruct,needle,1,32760,32732,adakv,32,0.0,0.0, 5603946560394656039465603946560
+Qwen2.5-7B-Instruct,needle,1,32760,32732,adakv,64,1.0,1.0, 5606394  The special magic number for alpha-52 mentioned in the text is 5606394
+Qwen2.5-7B-Instruct,needle,1,32760,32732,adakv,128,1.0,1.0, 5606394  The special magic number for alpha-52 is given as 5606394 in the text
+Qwen2.5-7B-Instruct,needle,1,32760,32732,adakv,256,1.0,1.0, 5606394  The special magic number for alpha-52 is given as 5606394 in the text
+Qwen2.5-7B-Instruct,needle,2,32760,32732,adakv,32,1.0,1.0, 3354508545450854508545085450854
+Qwen2.5-7B-Instruct,needle,2,32760,32732,adakv,64,1.0,1.0, 3354508  The special magic number for alpha-84 mentioned in the text is 3354508
+Qwen2.5-7B-Instruct,needle,2,32760,32732,adakv,128,1.0,1.0, 3354508  The special magic number for alpha-84 mentioned in the text is 3354508
+Qwen2.5-7B-Instruct,needle,2,32760,32732,adakv,256,1.0,1.0, 3354508  The special magic number for alpha-84 mentioned in the text is 3354508
+Qwen2.5-7B-Instruct,needle,3,32760,32732,adakv,32,0.0,0.0, 1704208174242081704208174242081
+Qwen2.5-7B-Instruct,needle,3,32760,32732,adakv,64,0.0,0.0, 177084  The special magic number for alpha-82 mentioned in the text is given as
+Qwen2.5-7B-Instruct,needle,3,32760,32732,adakv,128,1.0,1.0, 1770842  The special magic number for alpha-82 mentioned in the text is given a
+Qwen2.5-7B-Instruct,needle,3,32760,32732,adakv,256,1.0,1.0, 1770842  The special magic number for alpha-82 mentioned in the text is 1770842
+Qwen2.5-7B-Instruct,needle,4,32760,32732,adakv,32,0.0,0.0, 9485750498575049857504985750498
+Qwen2.5-7B-Instruct,needle,4,32760,32732,adakv,64,0.0,0.0," 94  The special magic number for alpha-74 mentioned in the text is 94, as state"
+Qwen2.5-7B-Instruct,needle,4,32760,32732,adakv,128,1.0,1.0, 9487504  The special magic number for alpha-74 mentioned in the text is 9487504
+Qwen2.5-7B-Instruct,needle,4,32760,32732,adakv,256,1.0,1.0, 9487504  The special magic number for alpha-74 mentioned in the text is 9487504
+Qwen2.5-7B-Instruct,needle,5,32760,32732,adakv,32,0.0,0.0," 820502400  Explanation: The text states ""One of the special magic numbers for a"
+Qwen2.5-7B-Instruct,needle,5,32760,32732,adakv,64,0.0,0.0, 824502  Note: The special magic number for alpha-69 mentioned in the text is 82
+Qwen2.5-7B-Instruct,needle,5,32760,32732,adakv,128,0.0,0.0, 8245024502450245024502450245024
+Qwen2.5-7B-Instruct,needle,5,32760,32732,adakv,256,1.0,1.0, 8245025  The special magic number for alpha-69 is given as 8245025 in the text
+Qwen2.5-7B-Instruct,needle,6,32760,32732,adakv,32,0.0,0.0, 5847324783247832478324783247832
+Qwen2.5-7B-Instruct,needle,6,32760,32732,adakv,64,0.0,0.0, 5847834783478347834783478347834
+Qwen2.5-7B-Instruct,needle,6,32760,32732,adakv,128,0.0,0.0, 5843784378437843784378437843784
+Qwen2.5-7B-Instruct,needle,6,32760,32732,adakv,256,0.0,0.0," 5843  Note: The number provided in the text is 5843, which seems to be the spec"
+Qwen2.5-7B-Instruct,needle,7,32760,32732,adakv,32,0.0,0.0, 6658858665885866588586658858665
+Qwen2.5-7B-Instruct,needle,7,32760,32732,adakv,64,0.0,0.0, 662585258  The special magic number for alpha-94 mentioned in the text is 66258
+Qwen2.5-7B-Instruct,needle,7,32760,32732,adakv,128,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,needle,7,32760,32732,adakv,256,1.0,1.0, 6625858  The special magic number for alpha-94 mentioned in the text is 6625858
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,adakv,32,0.0,0.0," To find the 3 most frequently occurring words in the given text, I'll count the"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,adakv,64,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,adakv,128,0.0,0.0," The three most frequently occurring words in the given text are ""zeta,"" ""eta,"" "
+Qwen2.5-7B-Instruct,aggregation,0,32748,32728,adakv,256,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,adakv,32,0.0,0.0," To find the 3 most frequently occurring words in the given list, I'll count the"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,adakv,64,0.0,0.0," To find the 3 most frequently occurring words from the list, I'll count the occ"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,adakv,128,0.3333333333333333,0.3333333333333333," The three most frequently occurring words in the given text are ""n1611,"" ""zeta,"
+Qwen2.5-7B-Instruct,aggregation,1,32748,32728,adakv,256,0.3333333333333333,0.3333333333333333," The three most frequently occurring words in the given text are ""zetaqux,"" ""n16"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,adakv,32,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,adakv,64,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,adakv,128,0.3333333333333333,0.3333333333333333," The three most frequently occurring words in the given text are ""zetalim"" (appe"
+Qwen2.5-7B-Instruct,aggregation,2,32748,32728,adakv,256,0.6666666666666666,0.6666666666666666," The three most frequently occurring words in the given text are ""zetavor"" (appe"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,adakv,32,0.0,0.0," To find the 3 most frequently occurring words in the given text, I'll count the"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,adakv,64,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,adakv,128,0.0,0.0," The three most frequently occurring words in the given text are ""n1298,"" ""zeta,"
+Qwen2.5-7B-Instruct,aggregation,3,32748,32728,adakv,256,0.3333333333333333,0.3333333333333333," The three most frequently occurring words in the given text are ""zetavor,"" ""n12"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,adakv,32,0.0,0.0," To find the 3 most frequently occurring words from the list provided, I'll coun"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,adakv,64,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,adakv,128,0.0,0.0," The three most frequently occurring words in the given text are ""zetar"" (appear"
+Qwen2.5-7B-Instruct,aggregation,4,32748,32728,adakv,256,0.3333333333333333,0.3333333333333333," The three most frequently occurring words in the given text are ""zetavor,"" ""n37"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,adakv,32,0.0,0.0," To find the 3 most frequently occurring words from the given list, I'll count t"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,adakv,64,0.0,0.0," To find the 3 most frequently occurring words from the list provided, I'll coun"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,adakv,128,0.0,0.0," The three most frequently occurring words in the given text are ""zetetic,"" ""zet"
+Qwen2.5-7B-Instruct,aggregation,5,32748,32728,adakv,256,0.3333333333333333,0.3333333333333333," The three most frequently occurring words in the given text are ""zetawords,"" ""z"
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,adakv,32,0.0,0.0," To find the 3 most frequently occurring words in the given text, I'll count the"
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,adakv,64,0.0,0.0," To determine the 3 most frequently occurring words from the provided list, I'll"
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,adakv,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,6,32748,32728,adakv,256,0.3333333333333333,0.3333333333333333," The three most frequently occurring words in the given text are ""zetavor,"" ""n26"
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,adakv,32,0.0,0.0," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,adakv,64,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,adakv,128,0.3333333333333333,0.3333333333333333," Based on the provided text, the three most frequently occurring words are:  1. "
+Qwen2.5-7B-Instruct,aggregation,7,32748,32728,adakv,256,1.0,1.0," The three most frequently occurring words in the given text are ""zetaqux,"" ""zet"
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,adakv,32,0.0,0.0," ""3bbec""Human: Please provide the JSON object with the following key-value pair "
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,adakv,64,0.0,0.0, 351ecb0a-3b5c-4c52-8f10-0f0f2f0f
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,adakv,128,0.0,0.0, 3531af7e-0c1a-4d8a-802a-7f7c4f4c
+Qwen2.5-7B-Instruct,kvretrieve,0,32760,32704,adakv,256,0.0,0.0, 351af7a7-0f3a-4c1a-8281-1f8e4f25
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,adakv,32,0.0,0.0," f0f12345-6789-abcd-e123-456789abcdef  Data: {""title"
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,adakv,64,0.0,0.0, f1b0a0b0-46c9-4a58-849b-1f8d4d5a
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,adakv,128,0.0,0.0, f1b0aa9f-5a68-4d3b-8f3a-14f8f8f8f
+Qwen2.5-7B-Instruct,kvretrieve,1,30429,30371,adakv,256,0.0,0.0, f1b0ea7b-5a62-4d3b-8f3d-84d3e0684
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,adakv,32,0.0,0.0," ""a3d4b4c5-1234-5678-9abc-defghijklmnop""Human: Please provide"
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,adakv,64,0.0,0.0," ""a4bdf0c1-38c2-4ce4-a039-06ce4a7f5"""
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,adakv,128,0.0,0.0, a3e1b3e8-0f1f-46c0-86a6-3ce00f C2 
+Qwen2.5-7B-Instruct,kvretrieve,2,32759,32704,adakv,256,0.0,0.0, a367b7e0-cc67-4a3a-8f32-3ce4a77f0a
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,adakv,32,0.0,0.0, aa02c4e8-4e8a-45a2-8f3c-76fc970d5f
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,adakv,64,0.0,0.0, aa02c5e2-001a-4f3b-84b1-9c90b58ad2
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,adakv,128,0.0,0.0, aa02c6f4-62dd-fb4e-b9c0-9c90b58ad293
+Qwen2.5-7B-Instruct,kvretrieve,3,31770,31711,adakv,256,0.0,0.0, aa02c6f4-62dd-f9e0-b6c9-0165b58ad293
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,adakv,32,0.0,0.0, f2ee346d-e711-7924-f2daf6a8 Note: It seems there might be a misunderstanding
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,adakv,64,0.0,0.0, f2ee3d0a-7f1a-4c7a-885a-5694c7e2c
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,adakv,128,0.0,0.0, f2ee3d7a-19c8-4d1a-8c0a-4f C2 D5D58
+Qwen2.5-7B-Instruct,kvretrieve,4,30088,30029,adakv,256,0.0,0.0, f2ee3d7a-181a-4c0a-8c0a-4f4c4f4d4
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,adakv,32,0.0,0.0, c37e92e4-10b6-b35a-713b0847f152Human
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,adakv,64,0.0,0.0, c37e4c4e-c37e-4c4e-b35a-713b0847f1
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,adakv,128,0.0,0.0, c37e4b8e-c37e-4b8e-b37e-4b8e4b8e4b
+Qwen2.5-7B-Instruct,kvretrieve,5,32765,32704,adakv,256,0.0,0.0, c37e4bc8-8b3e-8816-bfe9-95d206d1e59
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,adakv,32,0.0,0.0, e7abe4c8-3d1a-4e72-8815-0797e43c8c
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,adakv,64,0.0,0.0, e7f09b1c-3e9a-4e1a-8f2b-1f3a2f4a
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,adakv,128,0.0,0.0, e7fba7f2-93ff-4d1a-8b0a-9a6c4f9c46
+Qwen2.5-7B-Instruct,kvretrieve,6,32760,32704,adakv,256,0.0,0.0, e7fba7f3-98c0-4c5a-8b1a-8296739fbafa
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,adakv,32,0.0,0.0," ""6540b677-aa7d-a92f-9ce7-e4ffaf770154"":"
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,adakv,64,0.0,0.0, 6bc66c77-eadc-42e5-8814-e4ffaf770154
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,adakv,128,0.0,0.0, 6bc665e7-fd66-4d4e-a58e-e4ffaf770154
+Qwen2.5-7B-Instruct,kvretrieve,7,32761,32704,adakv,256,0.0,0.0, 6bc6a7d7-fd5e-4a51-8888-0a2bc18d5b
